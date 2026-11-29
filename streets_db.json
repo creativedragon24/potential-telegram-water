@@ -67,7 +67,7 @@
   "სოფ დიღომი": {
     "name": "სოფ.დიღომი",
     "district": "Saburtalo",
-    "seen_count": 683
+    "seen_count": 686
   },
   "ვეფხისტყაოსნის ქ n 48 თან": {
     "name": "ვეფხისტყაოსნის ქ.N 48-თან",
@@ -957,7 +957,7 @@
   "დიდი დიღომი": {
     "name": "დიდი დიღომი",
     "district": "Saburtalo",
-    "seen_count": 117
+    "seen_count": 119
   },
   "ნინო ორბელიანი აბაშიძის ქ  n9 ში": {
     "name": "ნინო ორბელიანი-აბაშიძის ქ. N9 ში",
@@ -977,7 +977,7 @@
   "მუხიანი 2": {
     "name": "მუხიანი 2",
     "district": "Gldani",
-    "seen_count": 243
+    "seen_count": 244
   },
   "განთიადის ქ  2 შეს  n18 თან": {
     "name": "განთიადის ქ. 2 შეს. N18 თან",
@@ -4022,7 +4022,7 @@
   "სოფ  გიორგიწმინდა": {
     "name": "სოფ. გიორგიწმინდა",
     "district": "Gldani",
-    "seen_count": 51
+    "seen_count": 52
   },
   "სანდრო კანდელაკის ქ  n61 თან": {
     "name": "სანდრო კანდელაკის ქ. N61-თან",
@@ -16842,12 +16842,12 @@
   "სამრეწველოს დასახლების 1 ქუჩას": {
     "name": "სამრეწველოს დასახლების 1 ქუჩას",
     "district": "Isani",
-    "seen_count": 12
+    "seen_count": 13
   },
   "მეველეს": {
     "name": "მეველეს",
     "district": "Isani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "სახალხოს": {
     "name": "სახალხოს",
@@ -16857,27 +16857,27 @@
   "გეთიას": {
     "name": "გეთიას",
     "district": "Isani",
-    "seen_count": 14
+    "seen_count": 15
   },
   "გუდარეხს": {
     "name": "გუდარეხს",
     "district": "Isani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "წულაძის ქუჩას და წულაძის 1 ლ და მე 2 შესახვევს": {
     "name": "წულაძის ქუჩას და წულაძის 1-ლ და მე-2 შესახვევს",
     "district": "Isani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "3 გასავლებს": {
     "name": "3 გასავლებს",
     "district": "Isani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გაბრიელ სალოსის მე 3 და მე 4 შესახვევს  ზაურ მახარაშვილის": {
     "name": "გაბრიელ სალოსის მე-3 და მე-4 შესახვევს. ზაურ მახარაშვილის",
     "district": "Isani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ოთარ თაქთაქიშვილის ქ  n 12 თან": {
     "name": "ოთარ თაქთაქიშვილის ქ. N 12-თან",
@@ -28532,47 +28532,47 @@
   "მონადირის ქუჩაზე სატუმბო სადგურში": {
     "name": "მონადირის ქუჩაზე სატუმბო სადგურში",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ავშნის ქუჩას": {
     "name": "ავშნის ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ნუშის ქუჩას და ანტონ მე 2 ქუჩას და მონადირის ქუჩას": {
     "name": "ნუშის ქუჩას და ანტონ მე-2 ქუჩას და მონადირის ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ფირცხალავასქუჩას": {
     "name": "ფირცხალავასქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ძმები ჭილაშვილების ქუჩას": {
     "name": "ძმები ჭილაშვილების ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ფრანგიშვილის ქუჩას": {
     "name": "ფრანგიშვილის ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ივე მუხიანის დაჩებს  და გობრონიძის n46": {
     "name": "(ივე მუხიანის დაჩებს) და გობრონიძის N46",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "მუხიანის iii": {
     "name": "მუხიანის III",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ivბ მ რ  ბარბარე ბაირამაშვილის ქუჩას": {
     "name": "IVბ მ/რ. ბარბარე ბაირამაშვილის ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "სესილია თაყაიშვილის ქ  n38 თან": {
     "name": "სესილია თაყაიშვილის ქ. N38-თან",
@@ -28703,5 +28703,50 @@
     "name": "ოთარ ღუდუშაურის N4 თან",
     "district": "Nadzaladevi",
     "seen_count": 2
+  },
+  "სერგო წულაძის ქ  1 შეს  n22 თან": {
+    "name": "სერგო წულაძის ქ. 1 შეს. N22-თან",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ხატაეთის ქ  n56 თან": {
+    "name": "ხატაეთის ქ. N56-თან",
+    "district": "Saburtalo",
+    "seen_count": 2
+  },
+  "ხატაეთის ქ  n54": {
+    "name": "ხატაეთის ქ. N54",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "ხატაეთის ქ  მთლიანად": {
+    "name": "ხატაეთის ქ. მთლიანად",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "ზაურ მახარაშვილის ქ  n6 ში": {
+    "name": "ზაურ მახარაშვილის ქ. N6-ში",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ზაურ მახარაშვილის ქ": {
+    "name": "ზაურ მახარაშვილის ქ.",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ყაზბეგის ქ  n27 თან": {
+    "name": "ყაზბეგის ქ. N27-თან",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "გიორგიწმინდა": {
+    "name": "გიორგიწმინდა",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "პეტრე იბერის ქ  n12 თან": {
+    "name": "პეტრე იბერის ქ. N12-თან",
+    "district": "Saburtalo",
+    "seen_count": 1
   }
 }
