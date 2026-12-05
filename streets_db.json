@@ -182,7 +182,7 @@
   "ჟინვალის": {
     "name": "ჟინვალის",
     "district": "Nadzaladevi",
-    "seen_count": 22
+    "seen_count": 23
   },
   "ბოგვის": {
     "name": "ბოგვის",
@@ -742,7 +742,7 @@
   "ზოოვეტის დასახლებას": {
     "name": "ზოოვეტის დასახლებას",
     "district": "Krtsanisi",
-    "seen_count": 56
+    "seen_count": 57
   },
   "სვანების დასახლებას": {
     "name": "სვანების დასახლებას",
@@ -1237,7 +1237,7 @@
   "სვირის": {
     "name": "სვირის",
     "district": "Nadzaladevi",
-    "seen_count": 95
+    "seen_count": 96
   },
   "მირზაანიის": {
     "name": "მირზაანიის",
@@ -1602,7 +1602,7 @@
   "ერისთავის": {
     "name": "ერისთავის",
     "district": "Isani",
-    "seen_count": 104
+    "seen_count": 105
   },
   "ჩუბინიძეს და გურჯაანის ქ": {
     "name": "ჩუბინიძეს და გურჯაანის ქ",
@@ -1917,7 +1917,7 @@
   "სააკაძის": {
     "name": "სააკაძის",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "ბანეთიშვილის": {
     "name": "ბანეთიშვილის",
@@ -2212,27 +2212,27 @@
   "ჯანელიძის": {
     "name": "ჯანელიძის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "საჭილაოს": {
     "name": "საჭილაოს",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "წიკლაურის": {
     "name": "წიკლაურის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "გომბორის": {
     "name": "გომბორის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ხევსურეთის": {
     "name": "ხევსურეთის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "სვანეთის ქუჩებს და სააკაძის n15 n61  კენტები": {
     "name": "სვანეთის ქუჩებს და სააკაძის N15-N61 (კენტები)",
@@ -2597,12 +2597,12 @@
   "თამარ მეფის": {
     "name": "თამარ მეფის",
     "district": "Saburtalo",
-    "seen_count": 73
+    "seen_count": 74
   },
   "სარაჯიშვილის": {
     "name": "სარაჯიშვილის",
     "district": "Saburtalo",
-    "seen_count": 163
+    "seen_count": 164
   },
   "ვახტანგ სონღულაშვილის": {
     "name": "ვახტანგ სონღულაშვილის",
@@ -2822,7 +2822,7 @@
   "იმერეთის": {
     "name": "იმერეთის",
     "district": "Nadzaladevi",
-    "seen_count": 24
+    "seen_count": 25
   },
   "ჯავის": {
     "name": "ჯავის",
@@ -2837,7 +2837,7 @@
   "ზედაზენის": {
     "name": "ზედაზენის",
     "district": "Nadzaladevi",
-    "seen_count": 24
+    "seen_count": 25
   },
   "დიდი ჯიხაიშის": {
     "name": "დიდი ჯიხაიშის",
@@ -2847,7 +2847,7 @@
   "რიონჰესის": {
     "name": "რიონჰესის",
     "district": "Nadzaladevi",
-    "seen_count": 39
+    "seen_count": 40
   },
   "მოლოკოვის": {
     "name": "მოლოკოვის",
@@ -3107,12 +3107,12 @@
   "სოფ  ფონიჭალას": {
     "name": "სოფ. ფონიჭალას",
     "district": "Krtsanisi",
-    "seen_count": 39
+    "seen_count": 40
   },
   "გიგანტის დასახლებას": {
     "name": "გიგანტის დასახლებას",
     "district": "Krtsanisi",
-    "seen_count": 39
+    "seen_count": 40
   },
   "სოფ ჭალას": {
     "name": "სოფ.ჭალას",
@@ -3572,32 +3572,32 @@
   "მოლითის": {
     "name": "მოლითის",
     "district": "Nadzaladevi",
-    "seen_count": 12
+    "seen_count": 13
   },
   "ხევისუბნის": {
     "name": "ხევისუბნის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ზვარეთის": {
     "name": "ზვარეთის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "იფნევის": {
     "name": "იფნევის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ჟველაურის": {
     "name": "ჟველაურის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ედისის": {
     "name": "ედისის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "არალეთი": {
     "name": "არალეთი",
@@ -3607,12 +3607,12 @@
   "გოგაშენის": {
     "name": "გოგაშენის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ბჟოლეთის": {
     "name": "ბჟოლეთის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ხუდადოვი n1 25  კენტები  ვეშაპურის": {
     "name": "ხუდადოვი N1-25 (კენტები) ვეშაპურის",
@@ -3622,57 +3622,57 @@
   "ლალიონის": {
     "name": "ლალიონის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "მექანიზაციის": {
     "name": "მექანიზაციის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ერწოს": {
     "name": "ერწოს",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "მრევლიშვილის": {
     "name": "მრევლიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 43
+    "seen_count": 45
   },
   "ქვიშხეთის": {
     "name": "ქვიშხეთის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ქართლის": {
     "name": "ქართლის",
     "district": "Nadzaladevi",
-    "seen_count": 52
+    "seen_count": 53
   },
   "ვაზიანის": {
     "name": "ვაზიანის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "კვერნაულის": {
     "name": "კვერნაულის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ქუთათელაძის": {
     "name": "ქუთათელაძის",
     "district": "Nadzaladevi",
-    "seen_count": 68
+    "seen_count": 69
   },
   "მელქისედეკ 1 ის": {
     "name": "მელქისედეკ 1-ის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ახალდაბის": {
     "name": "ახალდაბის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ბეჟანიშვილის": {
     "name": "ბეჟანიშვილის",
@@ -3687,107 +3687,107 @@
   "ნინუას": {
     "name": "ნინუას",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ნათაძის": {
     "name": "ნათაძის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ბაგინეთის": {
     "name": "ბაგინეთის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "წიწამურის": {
     "name": "წიწამურის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ზესტაფონის": {
     "name": "ზესტაფონის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ცისარტყელას": {
     "name": "ცისარტყელას",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ხრესილის": {
     "name": "ხრესილის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ჭიჭინაძის": {
     "name": "ჭიჭინაძის",
     "district": "Nadzaladevi",
-    "seen_count": 100
+    "seen_count": 101
   },
   "კოხრეიძის": {
     "name": "კოხრეიძის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "კავთისხევის": {
     "name": "კავთისხევის",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "მახინჯაურის": {
     "name": "მახინჯაურის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "რკინიგზის": {
     "name": "რკინიგზის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ე  მანჯგალაძის": {
     "name": "ე. მანჯგალაძის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "მ  ქავთარაძის": {
     "name": "მ. ქავთარაძის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ინწკირველის": {
     "name": "ინწკირველის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ჩხიკვაძის": {
     "name": "ჩხიკვაძის",
     "district": "Nadzaladevi",
-    "seen_count": 19
+    "seen_count": 20
   },
   "კახიანის": {
     "name": "კახიანის",
     "district": "Nadzaladevi",
-    "seen_count": 30
+    "seen_count": 31
   },
   "ხიმშიაშვილის": {
     "name": "ხიმშიაშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ლიკანის": {
     "name": "ლიკანის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ნოვოროსიისკის  ოლგა კონსკაიას": {
     "name": "ნოვოროსიისკის (ოლგა კონსკაიას)",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "სურგულაძის": {
     "name": "სურგულაძის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "სუმბათაშვილ იუჟინის": {
     "name": "სუმბათაშვილ-იუჟინის",
@@ -3802,22 +3802,22 @@
   "ასკურავას": {
     "name": "ასკურავას",
     "district": "Nadzaladevi",
-    "seen_count": 28
+    "seen_count": 29
   },
   "საყვირის": {
     "name": "საყვირის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ლომთათიძის": {
     "name": "ლომთათიძის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ჭოპორტის": {
     "name": "ჭოპორტის",
     "district": "Nadzaladevi",
-    "seen_count": 24
+    "seen_count": 25
   },
   "ურიდიას  ჩოდრიშვილი": {
     "name": "ურიდიას (ჩოდრიშვილი)",
@@ -3827,52 +3827,52 @@
   "მიქატაძის": {
     "name": "მიქატაძის",
     "district": "Nadzaladevi",
-    "seen_count": 32
+    "seen_count": 33
   },
   "ჭილაიას": {
     "name": "ჭილაიას",
     "district": "Nadzaladevi",
-    "seen_count": 24
+    "seen_count": 25
   },
   "მახალდიანის": {
     "name": "მახალდიანის",
     "district": "Nadzaladevi",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ლეჩხუმის": {
     "name": "ლეჩხუმის",
     "district": "Nadzaladevi",
-    "seen_count": 30
+    "seen_count": 31
   },
   "ღრმაღელის": {
     "name": "ღრმაღელის",
     "district": "Nadzaladevi",
-    "seen_count": 24
+    "seen_count": 25
   },
   "კნოლევის": {
     "name": "კნოლევის",
     "district": "Nadzaladevi",
-    "seen_count": 52
+    "seen_count": 53
   },
   "სვანეთის": {
     "name": "სვანეთის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "გვაზაურის": {
     "name": "გვაზაურის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ბენდელიანის": {
     "name": "ბენდელიანის",
     "district": "Nadzaladevi",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ცინცაძის": {
     "name": "ცინცაძის",
     "district": "Nadzaladevi",
-    "seen_count": 223
+    "seen_count": 224
   },
   "ქსოვრელი": {
     "name": "ქსოვრელი",
@@ -4182,7 +4182,7 @@
   "იდუმალის": {
     "name": "იდუმალის",
     "district": "Samgori",
-    "seen_count": 17
+    "seen_count": 18
   },
   "წურწუმიას": {
     "name": "წურწუმიას",
@@ -4192,7 +4192,7 @@
   "ქინძმარაულის": {
     "name": "ქინძმარაულის",
     "district": "Samgori",
-    "seen_count": 31
+    "seen_count": 32
   },
   "ნაკაშიძის": {
     "name": "ნაკაშიძის",
@@ -4207,7 +4207,7 @@
   "ირინე ალექსიძის": {
     "name": "ირინე ალექსიძის",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "წმინდა ბარბარეს": {
     "name": "წმინდა ბარბარეს",
@@ -4237,7 +4237,7 @@
   "გუმათჰესის": {
     "name": "გუმათჰესის",
     "district": "Samgori",
-    "seen_count": 26
+    "seen_count": 27
   },
   "გუგუშვილის": {
     "name": "გუგუშვილის",
@@ -4247,7 +4247,7 @@
   "ენგურჰესის": {
     "name": "ენგურჰესის",
     "district": "Samgori",
-    "seen_count": 31
+    "seen_count": 32
   },
   "ცისკარიშვილის": {
     "name": "ცისკარიშვილის",
@@ -4272,12 +4272,12 @@
   "ფრისის": {
     "name": "ფრისის",
     "district": "Samgori",
-    "seen_count": 41
+    "seen_count": 42
   },
   "ალადასტურის": {
     "name": "ალადასტურის",
     "district": "Samgori",
-    "seen_count": 26
+    "seen_count": 27
   },
   "კვირიკაშვილის": {
     "name": "კვირიკაშვილის.",
@@ -4287,7 +4287,7 @@
   "ს რაიონი": {
     "name": "ს რაიონი:",
     "district": "Samgori",
-    "seen_count": 198
+    "seen_count": 199
   },
   "ვარკეთილის 3 ის i": {
     "name": "ვარკეთილის 3-ის I",
@@ -4447,7 +4447,7 @@
   "ქიზიყის": {
     "name": "ქიზიყის",
     "district": "Samgori",
-    "seen_count": 32
+    "seen_count": 33
   },
   "წნორის წყლის  აკაკი ვასაძე": {
     "name": "წნორის წყლის (აკაკი ვასაძე)",
@@ -4672,7 +4672,7 @@
   "სოფ  გამარჯვება": {
     "name": "სოფ. გამარჯვება",
     "district": "Samgori",
-    "seen_count": 47
+    "seen_count": 48
   },
   "ნასაგური": {
     "name": "ნასაგური",
@@ -4717,12 +4717,12 @@
   "ქვემო ფონიჭალა": {
     "name": "ქვემო ფონიჭალა",
     "district": "Samgori",
-    "seen_count": 25
+    "seen_count": 26
   },
   "რუსთავის გზატკეცილი": {
     "name": "რუსთავის გზატკეცილი",
     "district": "Samgori",
-    "seen_count": 38
+    "seen_count": 39
   },
   "გიგანტისა და ზოოვეტის დასახლებები": {
     "name": "გიგანტისა და ზოოვეტის დასახლებები",
@@ -5412,7 +5412,7 @@
   "ლადო ასათიანის": {
     "name": "ლადო ასათიანის",
     "district": "Saburtalo",
-    "seen_count": 47
+    "seen_count": 48
   },
   "ბეთლემის": {
     "name": "ბეთლემის",
@@ -5442,7 +5442,7 @@
   "ჯვარედინის შესახვევი": {
     "name": "ჯვარედინის შესახვევი",
     "district": "Saburtalo",
-    "seen_count": 42
+    "seen_count": 43
   },
   "ჯიბლაძის": {
     "name": "ჯიბლაძის",
@@ -5887,7 +5887,7 @@
   "ანდრონიკაშვილის": {
     "name": "ანდრონიკაშვილის",
     "district": "Saburtalo",
-    "seen_count": 37
+    "seen_count": 38
   },
   "ათონელის": {
     "name": "ათონელის",
@@ -6272,7 +6272,7 @@
   "წმინდა ბარბარეს უბანი": {
     "name": "წმინდა ბარბარეს უბანი",
     "district": "Samgori",
-    "seen_count": 46
+    "seen_count": 47
   },
   "გია ყანჩელის n29 თან": {
     "name": "გია ყანჩელის N29-თან",
@@ -6322,7 +6322,7 @@
   "ქსოვრელის": {
     "name": "ქსოვრელის",
     "district": "Nadzaladevi",
-    "seen_count": 44
+    "seen_count": 45
   },
   "ღოღობერიძის": {
     "name": "ღოღობერიძის",
@@ -6422,7 +6422,7 @@
   "ვახტანგ გორგასლის": {
     "name": "ვახტანგ გორგასლის",
     "district": "Mtatsminda",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ვახტანგ მეექვსე": {
     "name": "ვახტანგ მეექვსე",
@@ -6437,7 +6437,7 @@
   "ფარნავაზ მეფის": {
     "name": "ფარნავაზ მეფის",
     "district": "Mtatsminda",
-    "seen_count": 8
+    "seen_count": 9
   },
   "მანჯგალაძის 1 შეს n16 ში": {
     "name": "მანჯგალაძის 1 შეს N16-ში",
@@ -8942,7 +8942,7 @@
   "საჩხერის": {
     "name": "საჩხერის",
     "district": "Gldani",
-    "seen_count": 25
+    "seen_count": 26
   },
   "ალავერდი და ნეკრესის ქუჩებს": {
     "name": "ალავერდი და ნეკრესის ქუჩებს",
@@ -9482,7 +9482,7 @@
   "აფხაზეთის": {
     "name": "აფხაზეთის",
     "district": "Chugureti",
-    "seen_count": 7
+    "seen_count": 8
   },
   "აჭარის ქუჩებს და შესახვევებს ყველას": {
     "name": "აჭარის ქუჩებს და შესახვევებს ყველას",
@@ -9747,27 +9747,27 @@
   "რიონის": {
     "name": "რიონის",
     "district": "Gldani",
-    "seen_count": 17
+    "seen_count": 18
   },
   "მიხაკო წერეთელის": {
     "name": "მიხაკო წერეთელის",
     "district": "Gldani",
-    "seen_count": 12
+    "seen_count": 13
   },
   "ტაძრის": {
     "name": "ტაძრის",
     "district": "Gldani",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ილორის": {
     "name": "ილორის",
     "district": "Gldani",
-    "seen_count": 28
+    "seen_count": 29
   },
   "ზარზმის": {
     "name": "ზარზმის",
     "district": "Gldani",
-    "seen_count": 18
+    "seen_count": 19
   },
   "იპოლიტე ივანოვის": {
     "name": "იპოლიტე-ივანოვის",
@@ -10232,7 +10232,7 @@
   "სოფ ჭალას  სოფელ თელეთს": {
     "name": "სოფ.ჭალას. სოფელ თელეთს",
     "district": "Samgori",
-    "seen_count": 31
+    "seen_count": 32
   },
   "ვაგზლის ქუჩას": {
     "name": "ვაგზლის ქუჩას.",
@@ -11177,7 +11177,7 @@
   "კაკაბაძის": {
     "name": "კაკაბაძის",
     "district": "Saburtalo",
-    "seen_count": 18
+    "seen_count": 19
   },
   "ბატონიშვილის": {
     "name": "ბატონიშვილის",
@@ -12857,7 +12857,7 @@
   "ვეშაპურის": {
     "name": "ვეშაპურის",
     "district": "Chugureti",
-    "seen_count": 20
+    "seen_count": 21
   },
   "ს ქურდიანის ზაქრაძის": {
     "name": "ს.ქურდიანის(ზაქრაძის)",
@@ -15117,7 +15117,7 @@
   "დავით აღმაშენებლის": {
     "name": "დავით აღმაშენებლის",
     "district": "Saburtalo",
-    "seen_count": 21
+    "seen_count": 22
   },
   "გიორგი ნადარეიშვილის ქ  n14 თან": {
     "name": "გიორგი ნადარეიშვილის ქ. N14 თან",
@@ -16087,7 +16087,7 @@
   "მეგობრობის": {
     "name": "მეგობრობის",
     "district": "Gldani",
-    "seen_count": 12
+    "seen_count": 13
   },
   "მერაბ კოსტავას n6 თან": {
     "name": "მერაბ კოსტავას N6 თან",
@@ -17447,277 +17447,277 @@
   "ნუგზარ საჯაიას": {
     "name": "ნუგზარ საჯაიას",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "მიხეილ ცისკარიშვილის": {
     "name": "მიხეილ ცისკარიშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ტიმოთე გაბაშვილის": {
     "name": "ტიმოთე გაბაშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "აბელ ენუქიძის": {
     "name": "აბელ ენუქიძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ზურაბ კვანტრიშვილის": {
     "name": "ზურაბ კვანტრიშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ბესარიონ ჭიჭინაძის": {
     "name": "ბესარიონ ჭიჭინაძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გრიგოლ ლორთქიფანიძის  ყოფილი კაირო": {
     "name": "გრიგოლ ლორთქიფანიძის (ყოფილი კაირო)",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "პოლიციის  ყოფილი ჟორესის": {
     "name": "პოლიციის (ყოფილი ჟორესის)",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ჯამბულ წურწუმიას": {
     "name": "ჯამბულ წურწუმიას",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "აკაკი ფაღავას": {
     "name": "აკაკი ფაღავას",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "პაატა გუგუშვილის": {
     "name": "პაატა გუგუშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ნავთლუღის მე 2 დას": {
     "name": "ნავთლუღის მე-2 დას",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ლუკა რაზიკაშვილის": {
     "name": "(ლუკა რაზიკაშვილის",
     "district": "Samgori",
-    "seen_count": 11
+    "seen_count": 12
   },
   "ლევან რაზიკაშვილი": {
     "name": "ლევან რაზიკაშვილი",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "აზა ადამია": {
     "name": "აზა ადამია",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ნატო გიორგაძის": {
     "name": "ნატო გიორგაძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ნინო თოიძის და ელენე მეტრეველის ქუჩები": {
     "name": "ნინო თოიძის და ელენე მეტრეველის ქუჩები)",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "აფრიკის 360 ე კმ": {
     "name": "აფრიკის 360-ე კმ.",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "შალვა ნებიერიძის": {
     "name": "შალვა ნებიერიძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ანდრია გუგუშვილის": {
     "name": "ანდრია გუგუშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "დიმიტრი ერმაკოვის": {
     "name": "დიმიტრი ერმაკოვის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ოზაანის": {
     "name": "ოზაანის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გიორგი გურჯიევის": {
     "name": "გიორგი გურჯიევის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ალექსანდრე ზაალიშვილის": {
     "name": "ალექსანდრე ზაალიშვილის",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "ზურაბ დობორჯგინიძის": {
     "name": "ზურაბ დობორჯგინიძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "წარაფის": {
     "name": "წარაფის",
     "district": "Samgori",
-    "seen_count": 19
+    "seen_count": 20
   },
   "ნიკოლოზ აფხაზის": {
     "name": "ნიკოლოზ აფხაზის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გიორგი გვაზავას": {
     "name": "გიორგი გვაზავას",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "ბესო ბერიას": {
     "name": "ბესო ბერიას",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "თურაშაულის": {
     "name": "თურაშაულის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ემა ლალაევა ედიბერიძის": {
     "name": "ემა ლალაევა-ედიბერიძის",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "სავანის": {
     "name": "სავანის",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "იების": {
     "name": "იების",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "მერაბ ქვილითაიას": {
     "name": "მერაბ ქვილითაიას",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "ს ველის ქუჩას": {
     "name": "ს ველის ქუჩას",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გიორგი ოდიშელიძის": {
     "name": "გიორგი ოდიშელიძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გიორგი მაჩაბელის": {
     "name": "გიორგი მაჩაბელის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გიორგი  გივი  თურმანაულის": {
     "name": "გიორგი (გივი) თურმანაულის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ილია ბახტაძის": {
     "name": "ილია ბახტაძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ცაცა ამირეჯიბის": {
     "name": "ცაცა ამირეჯიბის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ვენერა ურუშაძის": {
     "name": "ვენერა ურუშაძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "დათო ყიფიანის": {
     "name": "დათო ყიფიანის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ქვემო მელითონეთა დას  დოსითეო ქუთათელის": {
     "name": "ქვემო მელითონეთა დას. დოსითეო ქუთათელის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "რევაზ კვირიკაშვილის": {
     "name": "რევაზ კვირიკაშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "მარია პერინის": {
     "name": "მარია პერინის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ფილადელფოს კიკნაძის": {
     "name": "ფილადელფოს კიკნაძის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "თეკლა ბატონიშვილის": {
     "name": "თეკლა ბატონიშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ვალენტინ გიგინეიშვილის": {
     "name": "ვალენტინ გიგინეიშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ვლადიმერ აღნიაშვილის": {
     "name": "ვლადიმერ აღნიაშვილის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "გაიოზ რექტორის": {
     "name": "გაიოზ რექტორის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "თამარის": {
     "name": "თამარის",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "31 ე ქარხნის მ ტ  სოფ  გაჩიანს": {
     "name": "31-ე ქარხნის მ/ტ. სოფ. გაჩიანს",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "სოფ  აგთაკლია": {
     "name": "სოფ. აგთაკლია",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "სოფ  ყარათაკლია": {
     "name": "სოფ. ყარათაკლია",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "სოფ  ყარაჯალარი": {
     "name": "სოფ. ყარაჯალარი",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "სოფ  ფოლადაანთკარი  ქუჩას": {
     "name": "სოფ. ფოლადაანთკარი. ქუჩას.",
@@ -17732,7 +17732,7 @@
   "ევსიტი ჟვანია": {
     "name": "ევსიტი ჟვანია",
     "district": "Samgori",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ს რაიონში  ზემო ფონიჭალა": {
     "name": "ს რაიონში: ზემო ფონიჭალა",
@@ -18127,12 +18127,12 @@
   "არბოს": {
     "name": "არბოს",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ქსნის": {
     "name": "ქსნის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ერწოს ქუჩებს": {
     "name": "ერწოს ქუჩებს",
@@ -18187,42 +18187,42 @@
   "ურეკის": {
     "name": "ურეკის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ცოდნისკარის": {
     "name": "ცოდნისკარის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ტყიბულის": {
     "name": "ტყიბულის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "სადმელის": {
     "name": "სადმელის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ველისციხის": {
     "name": "ველისციხის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ბარამიძის": {
     "name": "ბარამიძის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "იპოლიტოვ ივანოვის": {
     "name": "იპოლიტოვ-ივანოვის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ლიახვის": {
     "name": "ლიახვის",
     "district": "Nadzaladevi",
-    "seen_count": 9
+    "seen_count": 10
   },
   "რიონის ქუჩებს რამაზ შენგელიას ქ აკაკი ვასაძის ქუჩა": {
     "name": "რიონის ქუჩებს.რამაზ შენგელიას ქ.აკაკი ვასაძის ქუჩა",
@@ -19912,7 +19912,7 @@
   "ცქიტიშვილის": {
     "name": "ცქიტიშვილის",
     "district": "Gldani",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ავჭალის": {
     "name": "ავჭალის",
@@ -20882,27 +20882,27 @@
   "ზიგზაგის": {
     "name": "ზიგზაგის",
     "district": "Nadzaladevi",
-    "seen_count": 13
+    "seen_count": 14
   },
   "სანერგის": {
     "name": "სანერგის",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ნიკო მარის": {
     "name": "ნიკო მარის",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სუმბათაშვილის": {
     "name": "სუმბათაშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ურიდიას": {
     "name": "ურიდიას",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჩხიკვაძის ქუჩებს": {
     "name": "ჩხიკვაძის ქუჩებს",
@@ -20927,7 +20927,7 @@
   "სანზონის კორპუსებს": {
     "name": "სანზონის კორპუსებს",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გურამიშვილის გამზ": {
     "name": "გურამიშვილის გამზ.",
@@ -20942,7 +20942,7 @@
   "22ვ კორპუსები": {
     "name": "22ვ კორპუსები)",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ზღვისუბნის  თემქის  მე 11 მ რ ის 1 ლი კვარტალი": {
     "name": "ზღვისუბნის (თემქის) მე-11 მ/რ-ის 1-ლი კვარტალი",
@@ -20957,7 +20957,7 @@
   "ზღვის უბნის iv": {
     "name": "ზღვის უბნის IV",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "xბ კვარტლების": {
     "name": "Xბ კვარტლების",
@@ -20967,12 +20967,12 @@
   "რამაზ შენგელიას": {
     "name": "რამაზ შენგელიას",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჭყონდიდელის და ნიკოლოზ შენგელაიას ქუჩებს": {
     "name": "ჭყონდიდელის და ნიკოლოზ შენგელაიას ქუჩებს.",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "შეშელიძის": {
     "name": "შეშელიძის",
@@ -20982,12 +20982,12 @@
   "ეველინა თავაძის  ფეიქართა": {
     "name": "ეველინა თავაძის (ფეიქართა)",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "აკაკი ვასაძის": {
     "name": "აკაკი ვასაძის",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "გობრონიძის n 9": {
     "name": "გობრონიძის N 9",
@@ -21007,12 +21007,12 @@
   "ფოცხიშვილის": {
     "name": "ფოცხიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მონასტრის და ჭედიას ქუჩებს": {
     "name": "მონასტრის და ჭედიას ქუჩებს",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სანზონა": {
     "name": "სანზონა",
@@ -21032,12 +21032,12 @@
   "არალეთის": {
     "name": "არალეთის",
     "district": "Nadzaladevi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ხუდადოვის  1 25  კენტები": {
     "name": "ხუდადოვის №1–25 (კენტები)",
     "district": "Nadzaladevi",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მიხეილ ხვინგიას ქუჩები": {
     "name": "მიხეილ ხვინგიას ქუჩები.",
@@ -23337,112 +23337,112 @@
   "ქვლივიძის": {
     "name": "ქვლივიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "გოცირიძის": {
     "name": "გოცირიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ტერ  გრანელის": {
     "name": "ტერ. გრანელის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ბენაშვილის": {
     "name": "ბენაშვილის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "მამარდაშვილის": {
     "name": "მამარდაშვილის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "არაგვისპირელის": {
     "name": "არაგვისპირელის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ვერჰანის": {
     "name": "ვერჰანის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ბუხაიძის": {
     "name": "ბუხაიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "გორკის": {
     "name": "გორკის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ჩაისუბნის": {
     "name": "ჩაისუბნის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "კუმისის": {
     "name": "კუმისის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "თოიძის": {
     "name": "თოიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "წმინდა ნიკოლოზის": {
     "name": "წმინდა ნიკოლოზის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ნ  ჩხეიძის": {
     "name": "ნ. ჩხეიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "მარჯანიშვილის n53 67  ლუწებს": {
     "name": "მარჯანიშვილის N53-67-(ლუწებს)",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "n46 56 ლუწებს   ჩიტაიას n46 56 ლუწებს  n 1  7 კენტებს   მარჯანიშვილის შეს  ადიგენის": {
     "name": "N46-56(ლუწებს). ჩიტაიას N46-56(ლუწებს) N 1- 7(კენტებს). მარჯანიშვილის შეს. ადიგენის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ახალციხის": {
     "name": "ახალციხის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ნათიშვილს": {
     "name": "ნათიშვილს",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ოსიაურის": {
     "name": "ოსიაურის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ლენტეხის": {
     "name": "ლენტეხის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "კალანდარიშვილის": {
     "name": "კალანდარიშვილის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ციმაკურიძის": {
     "name": "ციმაკურიძის",
     "district": "Chugureti",
-    "seen_count": 2
+    "seen_count": 3
   },
   "შურდულის და ანთელავას": {
     "name": "შურდულის და ანთელავას",
@@ -23887,12 +23887,12 @@
   "სოფ  ფოლადაანთკარი  კრწანისის რაიონში  ზემო ფონიჭალა": {
     "name": "სოფ. ფოლადაანთკარი. კრწანისის რაიონში: ზემო ფონიჭალა",
     "district": "Samgori",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ვაგზლის ქუჩას  კორნელი სანაძე": {
     "name": "ვაგზლის ქუჩას. კორნელი სანაძე",
     "district": "Samgori",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ბაღაშვილის": {
     "name": "ბაღაშვილის",
@@ -25597,52 +25597,52 @@
   "26 მაისის": {
     "name": "26 მაისის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ალექსანდრე ყაზბეგის": {
     "name": "ალექსანდრე ყაზბეგის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბორის პაიჭაძის": {
     "name": "ბორის პაიჭაძის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჰერეთის": {
     "name": "ჰერეთის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გამარჯვების": {
     "name": "გამარჯვების",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ქაქუცა ჩოლოყაშვილის": {
     "name": "ქაქუცა ჩოლოყაშვილის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვიტალი დარასელიას": {
     "name": "ვიტალი დარასელიას",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დემეტრე თავდადებულის": {
     "name": "დემეტრე თავდადებულის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "და გაზის დასახლებას იმერეთის": {
     "name": "და გაზის დასახლებას იმერეთის",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "რევაზ ლაღიძე": {
     "name": "რევაზ ლაღიძე",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მუხიანის დას  1 მკ რ": {
     "name": "მუხიანის დას. 1 მკ-რ",
@@ -28847,7 +28847,7 @@
   "კალისტრატე ქუთათელაძის ქ  n5 თან": {
     "name": "კალისტრატე ქუთათელაძის ქ. N5-თან",
     "district": "Vake",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სხირტლაძე": {
     "name": "სხირტლაძე",
@@ -28897,7 +28897,7 @@
   "თამარაშვილის 1 2 10 ნომრებს": {
     "name": "თამარაშვილის 1 2 10 ნომრებს",
     "district": "Vake",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ძმები ორბელების ქ  n90 თან": {
     "name": "ძმები ორბელების ქ. N90 თან",
@@ -28912,206 +28912,216 @@
   "ჩარგლის": {
     "name": "ჩარგლის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მიხეილ ხვინგიას ქუჩებს  ცოტნე დადიანის მე 2 მ რ ს": {
     "name": "მიხეილ ხვინგიას ქუჩებს. ცოტნე დადიანის მე-2 მ/რ-ს",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დადიანის ქ   34 ის კორპუსებს": {
     "name": "დადიანის ქ. №34-ის კორპუსებს",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დადიანის ქ   13 323  კენტებს  და  2 160  ლუწებს": {
     "name": "დადიანის ქ. №13–323 (კენტებს) და №2–160 (ლუწებს)",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გურამიშვილის გამზირს": {
     "name": "გურამიშვილის გამზირს",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ბეჟანიშვილის ქუჩებს  ზღვის უბნის  თემქის  iii მ რ ის i კვარტლის  1": {
     "name": "ბეჟანიშვილის ქუჩებს. ზღვის უბნის (თემქის) III მ/რ-ის I კვარტლის (1",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ზღვის უბნის  თემქის  მე 11 მ რ ის i კვარტლის": {
     "name": "ზღვის უბნის (თემქის) მე-11 მ/რ-ის I კვარტლის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ზღვის უბნის  თემქის  მე 4 მ რ ის": {
     "name": "ზღვის უბნის (თემქის) მე-4 მ/რ-ის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "xბ კვარტლების ტერიტორიებს  შატილის": {
     "name": "Xბ კვარტლების ტერიტორიებს. შატილის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ომარ ხიზანიშვილის": {
     "name": "ომარ ხიზანიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სანდრო ახმეტელის": {
     "name": "სანდრო ახმეტელის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ფორე მოსულიშვილის": {
     "name": "ფორე მოსულიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ქართველთა და ებრაელთა ძმობის ხეივანი": {
     "name": "ქართველთა და ებრაელთა ძმობის ხეივანი",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ანგია ბოჭორიშვილის": {
     "name": "ანგია ბოჭორიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ვლადიმერ ნანეიშვილის": {
     "name": "ვლადიმერ ნანეიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გობრონიძის  9": {
     "name": "გობრონიძის №9",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ხიზაბავრის i ჩიხის": {
     "name": "ხიზაბავრის I ჩიხის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ანდრონიკაშვილის i შესახვევის": {
     "name": "ანდრონიკაშვილის I შესახვევის",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "04 12 ვაჟა ფშაველას გამზ  viiკვ  n7 თან": {
     "name": "04/12 ვაჟა-ფშაველას გამზ. VIIკვ. N7-თან",
     "district": "Vake",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გომის ქ  n 16 თან": {
     "name": "გომის ქ. N 16 თან",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გომის i და ii შესახვევი": {
     "name": "გომის I და II შესახვევი",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სალამის ქ": {
     "name": "სალამის ქ",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ბეთლემის ჩიხი": {
     "name": "ბეთლემის ჩიხი.",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "პავლე ინგოროყვას ქ  n10 თან": {
     "name": "პავლე ინგოროყვას ქ. N10 თან",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ინგოროყვას n 2 18  ლუწებს": {
     "name": "ინგოროყვას N 2-18 (ლუწებს)",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "n1 5  კენტებს": {
     "name": "N1-5 (კენტებს)",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სულხან საბას და იაშვილის n 2 12  ლუწებს": {
     "name": "სულხან-საბას და იაშვილის N 2-12 (ლუწებს)",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "n1 15  კენტებს  ქუჩებს": {
     "name": "N1-15 (კენტებს) ქუჩებს",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "როსტომ აბრამიშვილის ქ  2 შეს  n8 თან": {
     "name": "როსტომ აბრამიშვილის ქ. 2 შეს. N8 თან",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "26 მაისის ქ  n30 თან": {
     "name": "26 მაისის ქ. N30 თან",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დოდო აბაშიძე": {
     "name": "დოდო აბაშიძე.",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დადიანის ქ  n34 ში": {
     "name": "დადიანის ქ. N34 ში",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ხომლელის ქ  n3 თან": {
     "name": "ხომლელის ქ. N3 თან",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ვარკეთილის ზემო პლატოს": {
     "name": "ვარკეთილის ზემო პლატოს",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "აბაშვილის": {
     "name": "აბაშვილის",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "კალოუბნის ქ  32": {
     "name": "კალოუბნის ქ. 32",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "40 ნომრებს": {
     "name": "40 ნომრებს",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "შუამთის ქ   ა  და  ბ  კორპუსებს  ხომლელის ქ": {
     "name": "შუამთის ქ. „ა“ და „ბ“ კორპუსებს. ხომლელის ქ",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ალოუბნის 2 18 ლუწები ირინა შტენბერგი და ჯავახეთის ქუჩა": {
     "name": "ალოუბნის 2-18 ლუწები ირინა შტენბერგი და ჯავახეთის ქუჩა",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ნაგომარის ქ  n 49 ში": {
     "name": "ნაგომარის ქ. N 49 ში",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მუხრანის 7 და 9": {
     "name": "მუხრანის 7 და 9",
     "district": "Nadzaladevi",
+    "seen_count": 2
+  },
+  "ზურაბ ქვლივიძის ქ  n56 თან": {
+    "name": "ზურაბ ქვლივიძის ქ. N56 თან",
+    "district": "Chugureti",
+    "seen_count": 1
+  },
+  "შურდულის და ანთელავას ქუჩებს": {
+    "name": "შურდულის და ანთელავას ქუჩებს",
+    "district": "Chugureti",
     "seen_count": 1
   }
 }
