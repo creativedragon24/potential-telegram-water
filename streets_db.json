@@ -867,47 +867,47 @@
   "64 80 ლუწებს": {
     "name": "64-80(ლუწებს)",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "ბუდაპეშტის n13 29 კენტებს  14 44 ლუწებს": {
     "name": "ბუდაპეშტის N13-29(კენტებს) 14-44(ლუწებს)",
     "district": "Saburtalo",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ლვოვის n 81 97  კენტებს": {
     "name": "ლვოვის N 81-97 (კენტებს)",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "ვაზისუბნის  ისაკაძის  n 79 139 კენტებს 78 138 ლუწებს": {
     "name": "ვაზისუბნის (ისაკაძის) N 79-139(კენტებს)78-138(ლუწებს)",
     "district": "Saburtalo",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ბუდაპეშტის 1 ლი შესახვევი  მეგრელაძის ქუჩას": {
     "name": "ბუდაპეშტის 1-ლი შესახვევი. მეგრელაძის ქუჩას",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "დელისის ყველა ქუჩას  ჯებაშვილის": {
     "name": "დელისის ყველა ქუჩას (ჯებაშვილის)",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "ზალდასტანიშვილების": {
     "name": "ზალდასტანიშვილების",
     "district": "Saburtalo",
-    "seen_count": 23
+    "seen_count": 24
   },
   "ვ ჩიქოვანის": {
     "name": "ვ.ჩიქოვანის",
     "district": "Saburtalo",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ნუცუბიძის ქ n 1  47 კენტებს": {
     "name": "ნუცუბიძის ქ N 1 -47(კენტებს)",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "n 2 32  ლუწებს  და ნადარეიშვილის ქუჩას": {
     "name": "N 2-32 (ლუწებს) და ნადარეიშვილის ქუჩას",
@@ -927,12 +927,12 @@
   "ახალი ხეივნის": {
     "name": "ახალი ხეივნის",
     "district": "Krtsanisi",
-    "seen_count": 175
+    "seen_count": 176
   },
   "დიდი ხეივნის": {
     "name": "დიდი ხეივნის",
     "district": "Krtsanisi",
-    "seen_count": 175
+    "seen_count": 176
   },
   "უსახელაურის": {
     "name": "უსახელაურის",
@@ -1842,7 +1842,7 @@
   "თრიალეთის": {
     "name": "თრიალეთის",
     "district": "Samgori",
-    "seen_count": 18
+    "seen_count": 19
   },
   "ხომლელის": {
     "name": "ხომლელის",
@@ -1852,7 +1852,7 @@
   "გახოკიძის": {
     "name": "გახოკიძის",
     "district": "Samgori",
-    "seen_count": 26
+    "seen_count": 27
   },
   "მაისურაძის": {
     "name": "მაისურაძის",
@@ -3872,7 +3872,7 @@
   "ცინცაძის": {
     "name": "ცინცაძის",
     "district": "Nadzaladevi",
-    "seen_count": 230
+    "seen_count": 231
   },
   "ქსოვრელი": {
     "name": "ქსოვრელი",
@@ -3912,7 +3912,7 @@
   "სიონის": {
     "name": "სიონის",
     "district": "Krtsanisi",
-    "seen_count": 168
+    "seen_count": 169
   },
   "ერეკლე მეორეს": {
     "name": "ერეკლე მეორეს",
@@ -3922,7 +3922,7 @@
   "შარდენის": {
     "name": "შარდენის",
     "district": "Krtsanisi",
-    "seen_count": 168
+    "seen_count": 169
   },
   "ბამბის რიგის": {
     "name": "ბამბის რიგის",
@@ -4197,7 +4197,7 @@
   "ნაკაშიძის": {
     "name": "ნაკაშიძის",
     "district": "Samgori",
-    "seen_count": 185
+    "seen_count": 186
   },
   "ფაღავას": {
     "name": "ფაღავას",
@@ -4362,7 +4362,7 @@
   "შუამთის": {
     "name": "შუამთის",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "ლიზა ნაკაშიძე ბოლქვაძის": {
     "name": "ლიზა ნაკაშიძე-ბოლქვაძის",
@@ -4457,17 +4457,17 @@
   "ელდარის": {
     "name": "ელდარის",
     "district": "Samgori",
-    "seen_count": 20
+    "seen_count": 21
   },
   "ლორთქიფანიძის": {
     "name": "ლორთქიფანიძის",
     "district": "Samgori",
-    "seen_count": 54
+    "seen_count": 55
   },
   "კაკლიანის": {
     "name": "კაკლიანის",
     "district": "Samgori",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ბერიშვილის": {
     "name": "ბერიშვილის",
@@ -5307,7 +5307,7 @@
   "სანაპიროს": {
     "name": "სანაპიროს",
     "district": "Saburtalo",
-    "seen_count": 153
+    "seen_count": 154
   },
   "ს ჟღენტის": {
     "name": "ს.ჟღენტის",
@@ -6647,7 +6647,7 @@
   "ვარკეთილი 3": {
     "name": "ვარკეთილი 3",
     "district": "Samgori",
-    "seen_count": 57
+    "seen_count": 61
   },
   "მე 3 მიკროს 301": {
     "name": "მე-3 მიკროს 301",
@@ -7707,112 +7707,112 @@
   "აბჟანდაძეს": {
     "name": "აბჟანდაძეს",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "მე 3 ხეივნის": {
     "name": "მე-3 ხეივნის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "საბატონოს": {
     "name": "საბატონოს",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ცოლიკაურის": {
     "name": "ცოლიკაურის",
     "district": "Krtsanisi",
-    "seen_count": 165
+    "seen_count": 166
   },
   "წითლანაძის": {
     "name": "წითლანაძის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "გორგასლის ქ  20": {
     "name": "გორგასლის ქ. 20",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "გულუას": {
     "name": "გულუას",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "გულიას": {
     "name": "გულიას",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "გორგასლის n87 n115  კენტები": {
     "name": "გორგასლის N87-N115 (კენტები)",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "n30 n50  ლუწები": {
     "name": "N30-N50 (ლუწები)",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ს ქუჩას თავისი შესახვევებით და ჩიხებით": {
     "name": "ს ქუჩას თავისი შესახვევებით და ჩიხებით",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ლესელიძე კოტე აფხაზი n16 n44  ლუწები": {
     "name": "ლესელიძე-კოტე აფხაზი N16-N44 (ლუწები)",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "n27 n53  კენტები": {
     "name": "N27-N53 (კენტები)",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ვერცხლის": {
     "name": "ვერცხლის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ბამბის და რკინის რიგის": {
     "name": "ბამბის და რკინის რიგის",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ოქრომჭედლები": {
     "name": "ოქრომჭედლები",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "იეთიმ გურჯის": {
     "name": "იეთიმ გურჯის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ანტონ კატალიკოსის": {
     "name": "ანტონ კატალიკოსის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ყავლაშვილი": {
     "name": "ყავლაშვილი",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ილია და ნინო ნაკაშიძეები": {
     "name": "ილია და ნინო ნაკაშიძეები",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ნიშნიანიძე": {
     "name": "ნიშნიანიძე",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ჩახრუხაძე": {
     "name": "ჩახრუხაძე",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "დიუმას ქუჩებს": {
     "name": "დიუმას ქუჩებს.",
@@ -7827,52 +7827,52 @@
   "რეზო ჩხეიძის": {
     "name": "რეზო ჩხეიძის",
     "district": "Krtsanisi",
-    "seen_count": 166
+    "seen_count": 167
   },
   "თაბუკაშვილის": {
     "name": "თაბუკაშვილის",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ფხოვის": {
     "name": "ფხოვის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ჯამბულის": {
     "name": "ჯამბულის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "სობჩაკის": {
     "name": "სობჩაკის",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ჭანტურიას": {
     "name": "ჭანტურიას",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "სტამბის ჩიხის": {
     "name": "სტამბის ჩიხის",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ბროსეს": {
     "name": "ბროსეს",
     "district": "Krtsanisi",
-    "seen_count": 164
+    "seen_count": 165
   },
   "ზოოპარკის ტერიტორიას": {
     "name": "ზოოპარკის ტერიტორიას",
     "district": "Krtsanisi",
-    "seen_count": 62
+    "seen_count": 63
   },
   "რევაზ ლაღიძის და ვირსალაძის ქუჩებს": {
     "name": "რევაზ ლაღიძის და ვირსალაძის ქუჩებს",
     "district": "Krtsanisi",
-    "seen_count": 73
+    "seen_count": 74
   },
   "ვასო გოძიაშვილის ქ  n30 თან": {
     "name": "ვასო გოძიაშვილის ქ. N30-თან",
@@ -8392,7 +8392,7 @@
   "საქანელას": {
     "name": "საქანელას",
     "district": "Mtatsminda",
-    "seen_count": 45
+    "seen_count": 46
   },
   "გომარეთის ქ  n3 ში": {
     "name": "გომარეთის ქ. N3 ში",
@@ -9807,12 +9807,12 @@
   "საცხენისის": {
     "name": "საცხენისის",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "წნორის წყლის": {
     "name": "წნორის წყლის",
     "district": "Samgori",
-    "seen_count": 13
+    "seen_count": 14
   },
   "ჯავახეთის": {
     "name": "ჯავახეთის",
@@ -9827,12 +9827,12 @@
   "ბერიშვილის ქუჩებს": {
     "name": "ბერიშვილის ქუჩებს",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "კახეთის გზატკეცილის n 7": {
     "name": "კახეთის გზატკეცილის N 7",
     "district": "Samgori",
-    "seen_count": 12
+    "seen_count": 14
   },
   "n10 და n44   n76  ლუწებს": {
     "name": "N10 და N44 - N76 (ლუწებს).",
@@ -18672,7 +18672,7 @@
   "n 2 32  ლუწებს  და ნადარეიშვილის ქუჩას  აქვსენტი მეგრელიძე და ვახტანგ ჩიქოვანის ქუჩას": {
     "name": "N 2-32 (ლუწებს) და ნადარეიშვილის ქუჩას. აქვსენტი მეგრელიძე და ვახტანგ ჩიქოვანის ქუჩას",
     "district": "Saburtalo",
-    "seen_count": 4
+    "seen_count": 5
   },
   "წყნ  ვახტანგ გორგასალის ქ  n84 თან": {
     "name": "(წყნ) ვახტანგ გორგასალის ქ. N84 თან",
@@ -23002,7 +23002,7 @@
   "n33 ა და n44   n76  ლუწებს": {
     "name": "N33 ა და N44 - N76 (ლუწებს).",
     "district": "Samgori",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ანდრო ბიწაძის ქუჩასთან": {
     "name": "ანდრო ბიწაძის ქუჩასთან",
@@ -24832,22 +24832,22 @@
   "ჯავახეთის  გარდა ჯავახეთის n68": {
     "name": "ჯავახეთის (გარდა ჯავახეთის N68)",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "გ გაბაშვილის": {
     "name": "გ.გაბაშვილის",
     "district": "Samgori",
-    "seen_count": 4
+    "seen_count": 5
   },
   "10 და n 46 76  ლუწებს": {
     "name": "10 და N 46-76 (ლუწებს)",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "17 შინდისელი გმირის და ნოე რამიშვილს ქუჩებს": {
     "name": "17 შინდისელი გმირის და ნოე რამიშვილს ქუჩებს.",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ჟვანიას ქუჩა ბაშალეიშვილის ქ  გიორგი შენგელაიას ქ": {
     "name": "ჟვანიას ქუჩა.ბაშალეიშვილის ქ. გიორგი შენგელაიას ქ",
@@ -30007,7 +30007,7 @@
   "ვიქტორ კუპრაძის n59": {
     "name": "ვიქტორ კუპრაძის N59.",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მოსკოვის გამზირის 46": {
     "name": "მოსკოვის გამზირის 46",
@@ -30036,6 +30036,41 @@
   },
   "კუპრაძის 68": {
     "name": "კუპრაძის 68",
+    "district": "Samgori",
+    "seen_count": 3
+  },
+  "ნიკოლოზ ბარათაშვილის ქ  ბარათაშვილის ხიდის ქვეშ ნაით ოფისთან": {
+    "name": "ნიკოლოზ ბარათაშვილის ქ. ბარათაშვილის ხიდის ქვეშ ნაით ოფისთან",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "დიუმას ქუჩებს  მთაწმინდის რაიონი": {
+    "name": "დიუმას ქუჩებს. მთაწმინდის რაიონი",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "შალვა ნუცუბიძის ქ  n10 თან": {
+    "name": "შალვა ნუცუბიძის ქ. N10-თან",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "ჯავახეთის ქ  n17დ თან": {
+    "name": "ჯავახეთის ქ. N17დ-თან",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "კალოუბნის გარდა კალოუბნის  ა  და  ბ": {
+    "name": "კალოუბნის(გარდა)კალოუბნის \"ა\" და \"ბ\"",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ეკატერინე ბაღდავაძის": {
+    "name": "ეკატერინე ბაღდავაძის",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ქიზიყის n1": {
+    "name": "ქიზიყის N1",
     "district": "Samgori",
     "seen_count": 1
   }
