@@ -3647,7 +3647,7 @@
   "ქართლის": {
     "name": "ქართლის",
     "district": "Nadzaladevi",
-    "seen_count": 59
+    "seen_count": 60
   },
   "ვაზიანის": {
     "name": "ვაზიანის",
@@ -3677,7 +3677,7 @@
   "ბეჟანიშვილის": {
     "name": "ბეჟანიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 41
+    "seen_count": 42
   },
   "ჭყონდიდელის": {
     "name": "ჭყონდიდელის",
@@ -3797,7 +3797,7 @@
   "ქართველიშვილის": {
     "name": "ქართველიშვილის",
     "district": "Nadzaladevi",
-    "seen_count": 40
+    "seen_count": 41
   },
   "ასკურავას": {
     "name": "ასკურავას",
@@ -3852,7 +3852,7 @@
   "კნოლევის": {
     "name": "კნოლევის",
     "district": "Nadzaladevi",
-    "seen_count": 61
+    "seen_count": 62
   },
   "სვანეთის": {
     "name": "სვანეთის",
@@ -6302,17 +6302,17 @@
   "კონსტანტინე ილურიძის ქ  2 შეს": {
     "name": "კონსტანტინე ილურიძის ქ. 2 შეს",
     "district": "Nadzaladevi",
-    "seen_count": 28
+    "seen_count": 29
   },
   "გვაზაურის მე 2 შეს": {
     "name": "გვაზაურის მე-2 შეს",
     "district": "Nadzaladevi",
-    "seen_count": 28
+    "seen_count": 29
   },
   "თმოგვის": {
     "name": "თმოგვის",
     "district": "Nadzaladevi",
-    "seen_count": 28
+    "seen_count": 29
   },
   "ღრმაღელის ქუჩას": {
     "name": "ღრმაღელის ქუჩას",
@@ -6322,22 +6322,22 @@
   "ქსოვრელის": {
     "name": "ქსოვრელის",
     "district": "Nadzaladevi",
-    "seen_count": 53
+    "seen_count": 54
   },
   "ღოღობერიძის": {
     "name": "ღოღობერიძის",
     "district": "Nadzaladevi",
-    "seen_count": 40
+    "seen_count": 41
   },
   "ტოროშელიძისა და ქუჩებს": {
     "name": "ტოროშელიძისა და ქუჩებს",
     "district": "Nadzaladevi",
-    "seen_count": 28
+    "seen_count": 29
   },
   "შესახვევებს და ჩიხებს": {
     "name": "შესახვევებს და ჩიხებს",
     "district": "Nadzaladevi",
-    "seen_count": 29
+    "seen_count": 30
   },
   "ბეჩოს ქ  n 3 თან": {
     "name": "ბეჩოს ქ. N 3-თან",
@@ -9737,7 +9737,7 @@
   "ვაზისუბნის დას": {
     "name": "ვაზისუბნის დას.",
     "district": "Isani",
-    "seen_count": 30
+    "seen_count": 32
   },
   "დავით სარაჯიშვილის ქ  n13 თან": {
     "name": "დავით სარაჯიშვილის ქ. N13-თან",
@@ -17027,7 +17027,7 @@
   "სუნდუკიანის ქ": {
     "name": "სუნდუკიანის ქ.",
     "district": "Chugureti",
-    "seen_count": 12
+    "seen_count": 14
   },
   "თაყაიშვილის n11 თან": {
     "name": "თაყაიშვილის N11-თან",
@@ -30112,22 +30112,22 @@
   "ალიოშა ჯაფარიძის": {
     "name": "ალიოშა ჯაფარიძის",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ორთაჭალის n75 133  კენტებს": {
     "name": "ორთაჭალის N75-133 (კენტებს)",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "n 60 132  ლუწებს": {
     "name": "N 60-132 (ლუწებს)",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ს მე 2 შესახვევს": {
     "name": "ს მე-2 შესახვევს",
     "district": "Krtsanisi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ს n 49 89  კენტებს": {
     "name": "ს N 49-89 (კენტებს)",
@@ -30162,6 +30162,46 @@
   "მიქატაძის ქუჩა": {
     "name": "მიქატაძის ქუჩა",
     "district": "Gldani",
+    "seen_count": 1
+  },
+  "ვახტანგ მახალდიანის ქ  n34 თან": {
+    "name": "ვახტანგ მახალდიანის ქ. N34-თან",
+    "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "კუკური ჭოხონელიძის  დავით აღმაშენებლის გამზირის 32 2": {
+    "name": "კუკური ჭოხონელიძის. დავით აღმაშენებლის გამზირის 32/2",
+    "district": "Chugureti",
+    "seen_count": 1
+  },
+  "22 კორპუსები": {
+    "name": "22 კორპუსები",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ალუბლების ქუჩა ვაზისუბანში": {
+    "name": "ალუბლების ქუჩა ვაზისუბანში",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "შანდორ პეტეფის 61": {
+    "name": "შანდორ პეტეფის 61",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ორთაჭალის ქ  n104 თან": {
+    "name": "ორთაჭალის ქ. N104-თან",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "ავთანდილ ღოღობერიძის ქ  n 2 თან": {
+    "name": "ავთანდილ ღოღობერიძის ქ. N 2-თან",
+    "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "დაისის ქუჩას": {
+    "name": "დაისის ქუჩას",
+    "district": "Nadzaladevi",
     "seen_count": 1
   }
 }
