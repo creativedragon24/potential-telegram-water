@@ -6197,7 +6197,7 @@
   "ვახტანგ ჩიქოვანის": {
     "name": "ვახტანგ ჩიქოვანის",
     "district": "Vake",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ბუდაპეშტის n28 46  ლუწებს": {
     "name": "ბუდაპეშტის N28-46 (ლუწებს)",
@@ -8117,7 +8117,7 @@
   "ვარკეთილის მას  3": {
     "name": "ვარკეთილის მას. 3",
     "district": "Samgori",
-    "seen_count": 25
+    "seen_count": 28
   },
   "n6  შუამთის n28": {
     "name": "N6. შუამთის N28",
@@ -30197,11 +30197,41 @@
   "ავთანდილ ღოღობერიძის ქ  n 2 თან": {
     "name": "ავთანდილ ღოღობერიძის ქ. N 2-თან",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დაისის ქუჩას": {
     "name": "დაისის ქუჩას",
     "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "სააკაძის 2 გასასვლელს": {
+    "name": "სააკაძის 2 გასასვლელს",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "გოთუას 1": {
+    "name": "გოთუას 1",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "5 ნომრებს": {
+    "name": "5 ნომრებს.",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "ავქსენტი მეგრელიძის ქ n 12 ში": {
+    "name": "ავქსენტი მეგრელიძის ქ.N 12-ში",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "გ  და  დ  კორპუსებს": {
+    "name": "\"გ\" და \"დ\" კორპუსებს",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "კალოუბნის n31": {
+    "name": "კალოუბნის N31",
+    "district": "Samgori",
     "seen_count": 1
   }
 }
