@@ -67,7 +67,7 @@
   "სოფ დიღომი": {
     "name": "სოფ.დიღომი",
     "district": "Saburtalo",
-    "seen_count": 696
+    "seen_count": 698
   },
   "ვეფხისტყაოსნის ქ n 48 თან": {
     "name": "ვეფხისტყაოსნის ქ.N 48-თან",
@@ -1797,7 +1797,7 @@
   "სოხუმი": {
     "name": "სოხუმი",
     "district": "Vake",
-    "seen_count": 6
+    "seen_count": 7
   },
   "მწვანე ქუჩა": {
     "name": "მწვანე ქუჩა",
@@ -1917,7 +1917,7 @@
   "სააკაძის": {
     "name": "სააკაძის",
     "district": "Samgori",
-    "seen_count": 27
+    "seen_count": 28
   },
   "ბანეთიშვილის": {
     "name": "ბანეთიშვილის",
@@ -3917,7 +3917,7 @@
   "ერეკლე მეორეს": {
     "name": "ერეკლე მეორეს",
     "district": "Krtsanisi",
-    "seen_count": 4
+    "seen_count": 5
   },
   "შარდენის": {
     "name": "შარდენის",
@@ -3957,7 +3957,7 @@
   "დიდგორი": {
     "name": "დიდგორი",
     "district": "Mtatsminda",
-    "seen_count": 27
+    "seen_count": 28
   },
   "პატარა კახი": {
     "name": "პატარა კახი",
@@ -4632,17 +4632,17 @@
   "ლეონტი მროველის": {
     "name": "ლეონტი მროველის",
     "district": "Samgori",
-    "seen_count": 28
+    "seen_count": 29
   },
   "გოკიელის": {
     "name": "გოკიელის",
     "district": "Samgori",
-    "seen_count": 28
+    "seen_count": 29
   },
   "კამოს  ტყემალაძის": {
     "name": "კამოს (ტყემალაძის)",
     "district": "Samgori",
-    "seen_count": 25
+    "seen_count": 26
   },
   "არსენ მეკოკიშვილის ქუჩები": {
     "name": "არსენ მეკოკიშვილის ქუჩები",
@@ -9012,22 +9012,22 @@
   "2 მკ რ რაიონებს": {
     "name": "2 მკ/რ რაიონებს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "1 კვარტალს": {
     "name": "1 კვარტალს",
     "district": "Samgori",
-    "seen_count": 7
+    "seen_count": 8
   },
   "მე 2 კვარტლის n 1  8 კორპუსებს": {
     "name": "მე-2 კვარტლის N 1- 8 კორპუსებს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "მე 4 და მე 5 კვარტალს": {
     "name": "მე-4 და მე-5 კვარტალს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ჭირნახულის ქუჩას": {
     "name": "ჭირნახულის ქუჩას",
@@ -9057,57 +9057,57 @@
   "სოფ დიდი ლილო": {
     "name": "სოფ.დიდი ლილო",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "არსენ მეკოკიშვილის": {
     "name": "არსენ მეკოკიშვილის",
     "district": "Samgori",
-    "seen_count": 31
+    "seen_count": 32
   },
   "საქნავთის დასახლებას": {
     "name": "საქნავთის დასახლებას",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "სადგური ლილოს დასახლება": {
     "name": "სადგური ლილოს დასახლება",
     "district": "Samgori",
-    "seen_count": 21
+    "seen_count": 22
   },
   "ლოჭინოს დასახლებას": {
     "name": "ლოჭინოს დასახლებას",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "სოფელ გამარჯვებას": {
     "name": "სოფელ გამარჯვებას",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ლუდსახარშ  კასტელ ჯორჯიას": {
     "name": "ლუდსახარშ „კასტელ ჯორჯიას“",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "სოფ  წინუბანს": {
     "name": "სოფ. წინუბანს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ნასაგურს": {
     "name": "ნასაგურს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ვაზიანის სამხედრო ნაწილს": {
     "name": "ვაზიანის სამხედრო ნაწილს",
     "district": "Samgori",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ვარკეთილის მეურნეობას": {
     "name": "ვარკეთილის მეურნეობას",
     "district": "Samgori",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ორხევის დასახლებას და თეთრიხევის დას": {
     "name": "ორხევის დასახლებას და თეთრიხევის დას.",
@@ -9412,7 +9412,7 @@
   "გუდიაშვილი": {
     "name": "გუდიაშვილი",
     "district": "Mtatsminda",
-    "seen_count": 32
+    "seen_count": 33
   },
   "ფირდოუსის ქუჩაზე ხარფუხის სატუმბო სადგურში": {
     "name": "ფირდოუსის ქუჩაზე ხარფუხის სატუმბო სადგურში",
@@ -21407,27 +21407,27 @@
   "ჭირნახულის ქუჩა": {
     "name": "ჭირნახულის ქუჩა",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "სტურურას ქუჩა": {
     "name": "სტურურას ქუჩა",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "მე 2 კვარტლის ქუჩა": {
     "name": "მე-2 კვარტლის ქუჩა",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "აფხაზავას ქუჩა": {
     "name": "აფხაზავას ქუჩა",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ნამორაძის ქუჩა": {
     "name": "ნამორაძის ქუჩა",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ფრანგულიანის ქუჩები": {
     "name": "ფრანგულიანის ქუჩები",
@@ -29617,7 +29617,7 @@
   "დემეტრე თავდადებულის ქ": {
     "name": "დემეტრე თავდადებულის ქ.",
     "district": "Saburtalo",
-    "seen_count": 1
+    "seen_count": 2
   },
   "არჩილს მეფის 27 ნომერი": {
     "name": "არჩილს მეფის 27 ნომერი",
@@ -30242,7 +30242,7 @@
   "ორხევის დასახლება და თეთრი ხევის დას": {
     "name": "ორხევის დასახლება და თეთრი ხევის დას.",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "საქართველოს ერთიანობისათვის მებრძოლთა ქ n 6 თან": {
     "name": "საქართველოს ერთიანობისათვის მებრძოლთა ქ.N 6-თან",
@@ -30331,6 +30331,91 @@
   },
   "მუხიანის აგარაკებს  მუხიანი 2": {
     "name": "მუხიანის აგარაკებს (მუხიანი 2)",
+    "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "ვარკეთილის მას  ზემო პლ": {
+    "name": "ვარკეთილის მას. ზემო პლ.",
+    "district": "Samgori",
+    "seen_count": 2
+  },
+  "26 და 27 კორპუსებს": {
+    "name": "26 და 27 კორპუსებს.",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ალ  მაჭავარიანის ქ  n9ბ თან": {
+    "name": "ალ. მაჭავარიანის ქ. N9ბ თან",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "ალექსანდრე თვალჭრელიძის ქ  n46 თან": {
+    "name": "ალექსანდრე თვალჭრელიძის ქ. N46 თან",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "დემეტრე თავდადებულის ქ  2 ჩიხი n3 თან": {
+    "name": "დემეტრე თავდადებულის ქ. 2 ჩიხი N3 თან",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "შენ 2 ჩიხი": {
+    "name": "შენ.2 ჩიხი",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "წყნ  ცაბაძის ქ  n4 თან": {
+    "name": "(წყნ) ცაბაძის ქ. N4 თან",
+    "district": "Vake",
+    "seen_count": 2
+  },
+  "გიორგი შერვაშიძის ქ": {
+    "name": "გიორგი შერვაშიძის ქ.",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "ცაბაძის ქ": {
+    "name": "ცაბაძის ქ.",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "გრიგოლ აბაშიძის ქ": {
+    "name": "გრიგოლ აბაშიძის ქ.",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "მწვანე ქ": {
+    "name": "მწვანე ქ.",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "გაგრის ქ  მაია წყნეთელი": {
+    "name": "გაგრის ქ. მაია წყნეთელი",
+    "district": "Vake",
+    "seen_count": 1
+  },
+  "ზაირა კიკვიძის ქ  n3 თან": {
+    "name": "ზაირა კიკვიძის ქ. N3 თან",
+    "district": "Nadzaladevi",
+    "seen_count": 2
+  },
+  "ზაირა კიკვიძის ყოფილი მექანიზაციის": {
+    "name": "ზაირა კიკვიძის(ყოფილი მექანიზაციის).",
+    "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "ფერიცვალების ქ  n38 თან": {
+    "name": "ფერიცვალების ქ. N38 თან",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "87 113 კენტ": {
+    "name": "87-113(კენტ)",
+    "district": "Nadzaladevi",
+    "seen_count": 1
+  },
+  "დიდუბის დასახლების ქუჩა": {
+    "name": "დიდუბის დასახლების ქუჩა",
     "district": "Nadzaladevi",
     "seen_count": 1
   }
