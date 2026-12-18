@@ -67,7 +67,7 @@
   "სოფ დიღომი": {
     "name": "სოფ.დიღომი",
     "district": "Saburtalo",
-    "seen_count": 708
+    "seen_count": 712
   },
   "ვეფხისტყაოსნის ქ n 48 თან": {
     "name": "ვეფხისტყაოსნის ქ.N 48-თან",
@@ -492,7 +492,7 @@
   "ექვთიმე თაყაიშვილის": {
     "name": "ექვთიმე თაყაიშვილის",
     "district": "Mtatsminda",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ციურიხისა და ფუნიკულიორის ქუჩებს": {
     "name": "ციურიხისა და ფუნიკულიორის ქუჩებს.",
@@ -1402,7 +1402,7 @@
   "ჩოხელის": {
     "name": "ჩოხელის",
     "district": "Saburtalo",
-    "seen_count": 87
+    "seen_count": 88
   },
   "სამაჩაბლოს და კათალიკოს აბრაამის ქუჩებს": {
     "name": "სამაჩაბლოს და კათალიკოს აბრაამის ქუჩებს",
@@ -1427,17 +1427,17 @@
   "ნესტან დარეჯანის": {
     "name": "ნესტან-დარეჯანის",
     "district": "Saburtalo",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ასმათის": {
     "name": "ასმათის",
     "district": "Saburtalo",
-    "seen_count": 12
+    "seen_count": 13
   },
   "დავარის": {
     "name": "დავარის",
     "district": "Saburtalo",
-    "seen_count": 23
+    "seen_count": 24
   },
   "ვეფხისტყაოსანის": {
     "name": "ვეფხისტყაოსანის",
@@ -1447,12 +1447,12 @@
   "რამაზის": {
     "name": "რამაზის",
     "district": "Saburtalo",
-    "seen_count": 13
+    "seen_count": 14
   },
   "ფატმანის": {
     "name": "ფატმანის",
     "district": "Saburtalo",
-    "seen_count": 15
+    "seen_count": 17
   },
   "ერედვის და ხატაეთის ქუჩებს  სტრაბონის n1": {
     "name": "ერედვის და ხატაეთის ქუჩებს. სტრაბონის N1",
@@ -1662,7 +1662,7 @@
   "თაყაიშვილი": {
     "name": "თაყაიშვილი",
     "district": "Mtatsminda",
-    "seen_count": 24
+    "seen_count": 25
   },
   "ზაჰესი": {
     "name": "ზაჰესი",
@@ -1937,7 +1937,7 @@
   "პეტრიწის": {
     "name": "პეტრიწის",
     "district": "Samgori",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ირინა შტენბერგის": {
     "name": "ირინა შტენბერგის",
@@ -2597,27 +2597,27 @@
   "თამარ მეფის": {
     "name": "თამარ მეფის",
     "district": "Saburtalo",
-    "seen_count": 78
+    "seen_count": 80
   },
   "სარაჯიშვილის": {
     "name": "სარაჯიშვილის",
     "district": "Saburtalo",
-    "seen_count": 174
+    "seen_count": 176
   },
   "ვახტანგ სონღულაშვილის": {
     "name": "ვახტანგ სონღულაშვილის",
     "district": "Saburtalo",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ფარსმან სონღულაშვილის": {
     "name": "ფარსმან სონღულაშვილის",
     "district": "Saburtalo",
-    "seen_count": 16
+    "seen_count": 17
   },
   "იროდიონ სონღულაშვილის": {
     "name": "იროდიონ სონღულაშვილის",
     "district": "Saburtalo",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ცაგარელის": {
     "name": "ცაგარელის",
@@ -2632,37 +2632,37 @@
   "თაყაიშვილის": {
     "name": "თაყაიშვილის",
     "district": "Saburtalo",
-    "seen_count": 105
+    "seen_count": 106
   },
   "ხანძთელის": {
     "name": "ხანძთელის",
     "district": "Saburtalo",
-    "seen_count": 51
+    "seen_count": 52
   },
   "ჭიაურელის და კვირაცხოველის ქუჩებს": {
     "name": "ჭიაურელის და კვირაცხოველის ქუჩებს",
     "district": "Saburtalo",
-    "seen_count": 34
+    "seen_count": 35
   },
   "გიორგი ბრწყინვალეს": {
     "name": "გიორგი ბრწყინვალეს",
     "district": "Saburtalo",
-    "seen_count": 32
+    "seen_count": 33
   },
   "გიორგი ჭანტურია და დავით სარაჯიშვილის და გოგიშვილის": {
     "name": "გიორგი ჭანტურია და დავით სარაჯიშვილის და გოგიშვილის",
     "district": "Saburtalo",
-    "seen_count": 11
+    "seen_count": 12
   },
   "ვახტანგ გორგასლის ქუჩა": {
     "name": "ვახტანგ გორგასლის ქუჩა",
     "district": "Saburtalo",
-    "seen_count": 11
+    "seen_count": 12
   },
   "თოფჩიშვილის 26 და თოფჩიშვილის მე 6 ჩიხი": {
     "name": "თოფჩიშვილის 26 და თოფჩიშვილის მე-6 ჩიხი",
     "district": "Saburtalo",
-    "seen_count": 11
+    "seen_count": 12
   },
   "ტ  ტაბიძის n39 ში": {
     "name": "ტ. ტაბიძის N39-ში",
@@ -2782,7 +2782,7 @@
   "ავჭალა 2": {
     "name": "ავჭალა 2",
     "district": "Gldani",
-    "seen_count": 259
+    "seen_count": 260
   },
   "გუდიაშვილის ჩიხი 1": {
     "name": "გუდიაშვილის ჩიხი 1",
@@ -2932,7 +2932,7 @@
   "მაქს ტილკეს": {
     "name": "მაქს ტილკეს",
     "district": "Saburtalo",
-    "seen_count": 21
+    "seen_count": 22
   },
   "შმერლინგი": {
     "name": "შმერლინგი",
@@ -3382,7 +3382,7 @@
   "ავთანდილის": {
     "name": "ავთანდილის",
     "district": "Mtatsminda",
-    "seen_count": 45
+    "seen_count": 46
   },
   "შხეფის": {
     "name": "შხეფის",
@@ -3497,7 +3497,7 @@
   "ვაშლიჯვარის დას": {
     "name": "ვაშლიჯვარის დას.",
     "district": "Saburtalo",
-    "seen_count": 58
+    "seen_count": 60
   },
   "ირაკლი ფარჯიანის ქ   n4 თან": {
     "name": "ირაკლი ფარჯიანის ქ - N4-თან",
@@ -4792,7 +4792,7 @@
   "მაყაშვილის": {
     "name": "მაყაშვილის",
     "district": "Saburtalo",
-    "seen_count": 108
+    "seen_count": 109
   },
   "მაყაშვილის აღმართს": {
     "name": "მაყაშვილის აღმართს",
@@ -4932,7 +4932,7 @@
   "რჩეულიშვილის": {
     "name": "რჩეულიშვილის",
     "district": "Saburtalo",
-    "seen_count": 57
+    "seen_count": 58
   },
   "ჯაფარიძის": {
     "name": "ჯაფარიძის",
@@ -5042,7 +5042,7 @@
   "ტარიელის": {
     "name": "ტარიელის",
     "district": "Saburtalo",
-    "seen_count": 44
+    "seen_count": 45
   },
   "ბორბალოს": {
     "name": "ბორბალოს",
@@ -5907,12 +5907,12 @@
   "დიდგორის": {
     "name": "დიდგორის",
     "district": "Saburtalo",
-    "seen_count": 37
+    "seen_count": 40
   },
   "ჯავახიშვილის": {
     "name": "ჯავახიშვილის",
     "district": "Saburtalo",
-    "seen_count": 61
+    "seen_count": 62
   },
   "იოაკიმ და ანას": {
     "name": "იოაკიმ და ანას",
@@ -6257,7 +6257,7 @@
   "კვირაცხოვლის": {
     "name": "კვირაცხოვლის",
     "district": "Mtatsminda",
-    "seen_count": 24
+    "seen_count": 25
   },
   "ლაშა გიორგის": {
     "name": "ლაშა გიორგის",
@@ -6412,17 +6412,17 @@
   "პატარა კახის": {
     "name": "პატარა კახის",
     "district": "Mtatsminda",
-    "seen_count": 25
+    "seen_count": 26
   },
   "9 ძმა ხერხეულიძის": {
     "name": "9 ძმა ხერხეულიძის",
     "district": "Mtatsminda",
-    "seen_count": 9
+    "seen_count": 10
   },
   "ვახტანგ გორგასლის": {
     "name": "ვახტანგ გორგასლის",
     "district": "Mtatsminda",
-    "seen_count": 11
+    "seen_count": 13
   },
   "ვახტანგ მეექვსე": {
     "name": "ვახტანგ მეექვსე",
@@ -6437,7 +6437,7 @@
   "ფარნავაზ მეფის": {
     "name": "ფარნავაზ მეფის",
     "district": "Mtatsminda",
-    "seen_count": 12
+    "seen_count": 13
   },
   "მანჯგალაძის 1 შეს n16 ში": {
     "name": "მანჯგალაძის 1 შეს N16-ში",
@@ -7242,22 +7242,22 @@
   "ნიკო ბურის": {
     "name": "ნიკო ბურის",
     "district": "Saburtalo",
-    "seen_count": 14
+    "seen_count": 15
   },
   "შერმადინის": {
     "name": "შერმადინის",
     "district": "Saburtalo",
-    "seen_count": 50
+    "seen_count": 51
   },
   "ხატაეთის": {
     "name": "ხატაეთის",
     "district": "Saburtalo",
-    "seen_count": 47
+    "seen_count": 48
   },
   "ჰუგო ჰუბერტის": {
     "name": "ჰუგო ჰუბერტის",
     "district": "Saburtalo",
-    "seen_count": 25
+    "seen_count": 26
   },
   "ბარონ დებაის ქუჩებს და რაინეგსის ქ  n1 29 კენტებს": {
     "name": "ბარონ დებაის ქუჩებს და რაინეგსის ქ. N1-29(კენტებს)",
@@ -7372,7 +7372,7 @@
   "სტრაბონის": {
     "name": "სტრაბონის",
     "district": "Saburtalo",
-    "seen_count": 8
+    "seen_count": 9
   },
   "კლაპროტის და მირიან მეფის n4 ქუჩებს": {
     "name": "კლაპროტის და მირიან მეფის N4 ქუჩებს.",
@@ -8137,7 +8137,7 @@
   "ჭელიძის": {
     "name": "ჭელიძის",
     "district": "Gldani",
-    "seen_count": 33
+    "seen_count": 34
   },
   "ზარზმის და იპოლიტოვ ივანოვას ქუჩებს": {
     "name": "ზარზმის და იპოლიტოვ ივანოვას ქუჩებს",
@@ -9462,7 +9462,7 @@
   "ყირიმის ქ": {
     "name": "ყირიმის ქ",
     "district": "Chugureti",
-    "seen_count": 18
+    "seen_count": 19
   },
   "ყირიმის ქ  შესახვევბი": {
     "name": "ყირიმის ქ. შესახვევბი",
@@ -9482,7 +9482,7 @@
   "აფხაზეთის": {
     "name": "აფხაზეთის",
     "district": "Chugureti",
-    "seen_count": 11
+    "seen_count": 12
   },
   "აჭარის ქუჩებს და შესახვევებს ყველას": {
     "name": "აჭარის ქუჩებს და შესახვევებს ყველას",
@@ -9687,7 +9687,7 @@
   "სამადლოს": {
     "name": "სამადლოს",
     "district": "Mtatsminda",
-    "seen_count": 45
+    "seen_count": 46
   },
   "ვახტანგ 6": {
     "name": "ვახტანგ 6",
@@ -11182,7 +11182,7 @@
   "ბატონიშვილის": {
     "name": "ბატონიშვილის",
     "district": "Saburtalo",
-    "seen_count": 12
+    "seen_count": 13
   },
   "ანდრონიკაშვილის და რენე შმერლინგის": {
     "name": "ანდრონიკაშვილის და რენე შმერლინგის",
@@ -11202,7 +11202,7 @@
   "შეყლაშვილის": {
     "name": "შეყლაშვილის",
     "district": "Saburtalo",
-    "seen_count": 23
+    "seen_count": 24
   },
   "ჰუგო ჰუბერტსის ქუჩას   სრულად": {
     "name": "ჰუგო ჰუბერტსის ქუჩას. (სრულად).",
@@ -12642,7 +12642,7 @@
   "ცხაკაიას": {
     "name": "ცხაკაიას",
     "district": "Saburtalo",
-    "seen_count": 32
+    "seen_count": 33
   },
   "ალ  ჯავახიშვილის": {
     "name": "ალ. ჯავახიშვილის",
@@ -12922,17 +12922,17 @@
   "ბაღაშვილი": {
     "name": "ბაღაშვილი",
     "district": "Gldani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "ქართლი": {
     "name": "ქართლი",
     "district": "Gldani",
-    "seen_count": 11
+    "seen_count": 12
   },
   "ხორავა და შავგულიძის ქუჩებს": {
     "name": "ხორავა და შავგულიძის ქუჩებს",
     "district": "Gldani",
-    "seen_count": 10
+    "seen_count": 11
   },
   "დემეტრე თავდადებულის ქ  60 70 ლუწები": {
     "name": "დემეტრე თავდადებულის ქ. 60-70 ლუწები",
@@ -13902,7 +13902,7 @@
   "სონღულაშვილის": {
     "name": "სონღულაშვილის",
     "district": "Saburtalo",
-    "seen_count": 21
+    "seen_count": 22
   },
   "ხატაეთის ქ  n 30 თან": {
     "name": "ხატაეთის ქ. N 30-თან",
@@ -13937,7 +13937,7 @@
   "27 კორპუსებს": {
     "name": "27 კორპუსებს",
     "district": "Nadzaladevi",
-    "seen_count": 17
+    "seen_count": 18
   },
   "ჯავახეთის 26 თან": {
     "name": "ჯავახეთის 26-თან",
@@ -14232,7 +14232,7 @@
   "არქანჯელო ლამბერტის": {
     "name": "არქანჯელო ლამბერტის",
     "district": "Saburtalo",
-    "seen_count": 9
+    "seen_count": 10
   },
   "მ  კოსტავას 71 თან": {
     "name": "მ. კოსტავას 71-თან",
@@ -14712,12 +14712,12 @@
   "შინდისში  ფარნავაზ მეფის": {
     "name": "შინდისში: ფარნავაზ მეფის",
     "district": "Mtatsminda",
-    "seen_count": 12
+    "seen_count": 13
   },
   "მირიან მეფის": {
     "name": "მირიან მეფის.",
     "district": "Mtatsminda",
-    "seen_count": 18
+    "seen_count": 20
   },
   "წავკისში  დიდგორის": {
     "name": "წავკისში: დიდგორის",
@@ -15112,12 +15112,12 @@
   "ალ  ცაგარელის": {
     "name": "ალ. ცაგარელის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დავით აღმაშენებლის": {
     "name": "დავით აღმაშენებლის",
     "district": "Saburtalo",
-    "seen_count": 26
+    "seen_count": 28
   },
   "გიორგი ნადარეიშვილის ქ  n14 თან": {
     "name": "გიორგი ნადარეიშვილის ქ. N14 თან",
@@ -19662,7 +19662,7 @@
   "მუხრან მაჭავარიანის": {
     "name": "მუხრან მაჭავარიანის",
     "district": "Gldani",
-    "seen_count": 21
+    "seen_count": 22
   },
   "პეტრე სარაჯიშვილის": {
     "name": "პეტრე სარაჯიშვილის",
@@ -19672,7 +19672,7 @@
   "კვანტალიანის": {
     "name": "კვანტალიანის",
     "district": "Gldani",
-    "seen_count": 14
+    "seen_count": 15
   },
   "გოძიაშვილის": {
     "name": "გოძიაშვილის",
@@ -19697,7 +19697,7 @@
   "იასამნის": {
     "name": "იასამნის",
     "district": "Gldani",
-    "seen_count": 19
+    "seen_count": 20
   },
   "ემხვარის": {
     "name": "ემხვარის",
@@ -19717,7 +19717,7 @@
   "უგრელიძის": {
     "name": "უგრელიძის",
     "district": "Gldani",
-    "seen_count": 14
+    "seen_count": 15
   },
   "სვეტიცხოვლის": {
     "name": "სვეტიცხოვლის",
@@ -19837,7 +19837,7 @@
   "თინათინის": {
     "name": "თინათინის",
     "district": "Gldani",
-    "seen_count": 14
+    "seen_count": 15
   },
   "შმერლინგის": {
     "name": "შმერლინგის",
@@ -19852,7 +19852,7 @@
   "ისიდორე დოლიძის": {
     "name": "ისიდორე დოლიძის",
     "district": "Gldani",
-    "seen_count": 19
+    "seen_count": 20
   },
   "მიხეილ მესხის და გოგიშვილის ქუჩებს": {
     "name": "მიხეილ მესხის და გოგიშვილის ქუჩებს",
@@ -21277,7 +21277,7 @@
   "მიხეილ მესხის": {
     "name": "მიხეილ მესხის",
     "district": "Saburtalo",
-    "seen_count": 8
+    "seen_count": 9
   },
   "გოგიშვილის": {
     "name": "გოგიშვილის",
@@ -21397,7 +21397,7 @@
   "12 კორპუსებს": {
     "name": "12 კორპუსებს",
     "district": "Samgori",
-    "seen_count": 16
+    "seen_count": 17
   },
   "v კვარტალს": {
     "name": "V კვარტალს",
@@ -22472,7 +22472,7 @@
   "კრისტოფერ კასტელის": {
     "name": "კრისტოფერ კასტელის",
     "district": "Saburtalo",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ოსკარ შმერლინგის n1 n13  კენტები  n2 n14  ლუწები": {
     "name": "ოსკარ შმერლინგის N1-N13 (კენტები) N2-N14 (ლუწები)",
@@ -26192,7 +26192,7 @@
   "ბერტა ფონ ზუტნერის": {
     "name": "ბერტა ფონ ზუტნერის",
     "district": "Saburtalo",
-    "seen_count": 7
+    "seen_count": 8
   },
   "რაინეგსის n1 29 კენტებს": {
     "name": "რაინეგსის N1-29(კენტებს)",
@@ -26407,7 +26407,7 @@
   "მარიჯანის": {
     "name": "მარიჯანის",
     "district": "Mtatsminda",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ვახტანგ 6 ის ქუჩას": {
     "name": "ვახტანგ 6-ის ქუჩას",
@@ -30337,7 +30337,7 @@
   "ვარკეთილის მას  ზემო პლ": {
     "name": "ვარკეთილის მას. ზემო პლ.",
     "district": "Samgori",
-    "seen_count": 2
+    "seen_count": 4
   },
   "26 და 27 კორპუსებს": {
     "name": "26 და 27 კორპუსებს.",
@@ -30542,302 +30542,302 @@
   "როსტევან მეფის ქ": {
     "name": "როსტევან მეფის ქ.",
     "district": "Saburtalo",
-    "seen_count": 6
+    "seen_count": 8
   },
   "და შერმადინის კვეთა": {
     "name": "და შერმადინის კვეთა",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სხვიტორის": {
     "name": "სხვიტორის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "კასკადის ენერგეტიკის ქუჩებს საბურთალოს რაიონში  ქოშიგორა  ჭავჭავაძის": {
     "name": "კასკადის ენერგეტიკის ქუჩებს საბურთალოს რაიონში: ქოშიგორა (ჭავჭავაძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "უდაბნოს": {
     "name": "უდაბნოს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მოწამეთას": {
     "name": "მოწამეთას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "კელასაურის": {
     "name": "კელასაურის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ასი ათასი მოწამეთას ქუჩებს": {
     "name": "ასი ათასი მოწამეთას ქუჩებს)",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სასოფლოს დას": {
     "name": "სასოფლოს დას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სოფ  ზურგოვანს  კოსტავას": {
     "name": "სოფ. ზურგოვანს (კოსტავას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სამაჩაბლოს": {
     "name": "სამაჩაბლოს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვიქტორ ნოზაძის ქუჩას": {
     "name": "ვიქტორ ნოზაძის ქუჩას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მუხათგვერდის გზას": {
     "name": "მუხათგვერდის გზას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დიღმის სასწავლო მეურნეობას": {
     "name": "დიღმის სასწავლო მეურნეობას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "აღამაშენბლის ხეივანი მე 12 კილომეტრს": {
     "name": "აღამაშენბლის ხეივანი მე-12 კილომეტრს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბენდუქიძის დასახლებას": {
     "name": "ბენდუქიძის დასახლებას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ხელაშვილის": {
     "name": "ხელაშვილის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ფარნავზის": {
     "name": "ფარნავზის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გ ბრწყინვალეს": {
     "name": "გ.ბრწყინვალეს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დ თავდადებულის": {
     "name": "დ.თავდადებულის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ფერაძის": {
     "name": "ფერაძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გოგიაშვილის": {
     "name": "გოგიაშვილის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გეხტმანის": {
     "name": "გეხტმანის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჭანდარის": {
     "name": "ჭანდარის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჰენრიკ პრინევსკის": {
     "name": "ჰენრიკ პრინევსკის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჰაინრიხ კლაპროთის": {
     "name": "ჰაინრიხ კლაპროთის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "არჩილ მეფის": {
     "name": "არჩილ მეფის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მარკო პოლოს": {
     "name": "მარკო პოლოს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჟოზეფ ტურნეფორის": {
     "name": "ჟოზეფ ტურნეფორის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ფედერიკ მონპერეს": {
     "name": "ფედერიკ მონპერეს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "კრისტიან სტივენის": {
     "name": "კრისტიან სტივენის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "იან ჰომერის": {
     "name": "იან ჰომერის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "იაკობ რაინეგსის": {
     "name": "იაკობ რაინეგსის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბარონ დე ბაის": {
     "name": "ბარონ დე ბაის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვეფხისტყაოსნის": {
     "name": "ვეფხისტყაოსნის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გულანშაროს": {
     "name": "გულანშაროს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მულღაზანზარის": {
     "name": "მულღაზანზარის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ნურადინ ფრიდონის": {
     "name": "ნურადინ ფრიდონის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ცამეტი ასურელი მამის": {
     "name": "ცამეტი ასურელი მამის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "როსტევანის": {
     "name": "როსტევანის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ლუარსაბ ანდრონიკაშვილის": {
     "name": "ლუარსაბ ანდრონიკაშვილის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გრიგოლ ჩხიკვაძის": {
     "name": "გრიგოლ ჩხიკვაძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჯანიაშვილის": {
     "name": "ჯანიაშვილის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბიძინა ბარათაშვილის": {
     "name": "ბიძინა ბარათაშვილის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "სარგის კაკაბაძის": {
     "name": "სარგის კაკაბაძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "შმერლინგის და თეთრი დუქნის ქუჩებს": {
     "name": "შმერლინგის და თეთრი დუქნის ქუჩებს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დაცვის პოლიციის დეპარტამენტს": {
     "name": "დაცვის პოლიციის დეპარტამენტს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ცენტრალურ საარჩევნო კომისიას": {
     "name": "ცენტრალურ საარჩევნო კომისიას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "თინათინ წერეთლის": {
     "name": "თინათინ წერეთლის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვალენტინ თოფურიას": {
     "name": "ვალენტინ თოფურიას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "თოფურიძის": {
     "name": "თოფურიძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ციალა გაბაშვილის ქუჩებს": {
     "name": "ციალა გაბაშვილის ქუჩებს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვაშლიჯვრის დასახლების კორპუსებს": {
     "name": "ვაშლიჯვრის დასახლების კორპუსებს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ვაშლიჯვრის კერძო დასასახლებას": {
     "name": "ვაშლიჯვრის კერძო დასასახლებას",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "გოძიაშვილის ქუჩებს": {
     "name": "გოძიაშვილის ქუჩებს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "შესახვევებს და კორპუსებს": {
     "name": "შესახვევებს და კორპუსებს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მარშალ გელევანის გამზირს": {
     "name": "მარშალ გელევანის გამზირს",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბროწეულის": {
     "name": "ბროწეულის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "აკ  ბაქრაძის": {
     "name": "აკ. ბაქრაძის",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "დიდუბის რაიონში  დიღმის მასივი i კვ ის n10": {
     "name": "დიდუბის რაიონში: დიღმის მასივი I კვ-ის N10",
     "district": "Saburtalo",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ჭყონდიდელის ქ  და ერითავისკვეთა": {
     "name": "ჭყონდიდელის ქ. და ერითავისკვეთა",
@@ -30857,46 +30857,76 @@
   "ვასო გოძიაშვილის ქ  3 შეს": {
     "name": "ვასო გოძიაშვილის ქ. 3 შეს.",
     "district": "Saburtalo",
-    "seen_count": 2
+    "seen_count": 4
   },
   "ტაბახმელა თამარ მეფის ქ  n 9 თან": {
     "name": "ტაბახმელა თამარ მეფის ქ. N 9-თან",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სულხან საბა ორბელიანის": {
     "name": "სულხან-საბა ორბელიანის",
     "district": "Mtatsminda",
-    "seen_count": 2
+    "seen_count": 4
   },
   "წავკისში": {
     "name": "წავკისში",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ვახტანგ მეექვსის": {
     "name": "ვახტანგ მეექვსის",
     "district": "Mtatsminda",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გ ბრწყინვალეს ქ n30 თან": {
     "name": "გ.ბრწყინვალეს ქ.N30-თან",
     "district": "Saburtalo",
-    "seen_count": 1
+    "seen_count": 2
   },
   "იუმაშევის ქ n19 ში": {
     "name": "იუმაშევის ქ N19-ში",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ორახელაშვილის": {
     "name": "ორახელაშვილის",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გიორგი  გუგა  ნახუცრიშვილის": {
     "name": "გიორგი (გუგა) ნახუცრიშვილის",
     "district": "Samgori",
+    "seen_count": 2
+  },
+  "ცხრა ძმის ქ n 44 თან": {
+    "name": "ცხრა ძმის ქ N 44-თან",
+    "district": "Chugureti",
+    "seen_count": 1
+  },
+  "ცხა ძმის 2 შეს  ცხრა ძმის ჩიხი": {
+    "name": "ცხა ძმის 2 შეს. ცხრა ძმის ჩიხი",
+    "district": "Chugureti",
+    "seen_count": 1
+  },
+  "ალექსანდრე ზაალიშვილის ქ n 4 ში": {
+    "name": "ალექსანდრე ზაალიშვილის ქ.N 4-ში",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ომარ ფხაკაძის n27 თან": {
+    "name": "ომარ ფხაკაძის N27-თან",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "აკაკი ხორავას ქ 1 შესახვევი n 2 თან": {
+    "name": "აკაკი ხორავას ქ.1 შესახვევი N 2-თან",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "თედორე უშაკოვის ქ": {
+    "name": "თედორე უშაკოვის ქ.",
+    "district": "Isani",
     "seen_count": 1
   }
 }
