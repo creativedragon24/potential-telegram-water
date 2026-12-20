@@ -2802,7 +2802,7 @@
   "მწვანე": {
     "name": "მწვანე",
     "district": "Tsqneti",
-    "seen_count": 22
+    "seen_count": 23
   },
   "გაგრის": {
     "name": "გაგრის",
@@ -3507,7 +3507,7 @@
   "მუხიანის დას": {
     "name": "მუხიანის დას.",
     "district": "Gldani",
-    "seen_count": 84
+    "seen_count": 86
   },
   "17 კორპუსებს": {
     "name": "17-კორპუსებს",
@@ -5252,7 +5252,7 @@
   "წავკისის": {
     "name": "წავკისის",
     "district": "Saburtalo",
-    "seen_count": 62
+    "seen_count": 63
   },
   "ოქროყანის": {
     "name": "ოქროყანის",
@@ -5787,17 +5787,17 @@
   "დაბა კიკეთს": {
     "name": "დაბა კიკეთს",
     "district": "Mtatsminda",
-    "seen_count": 38
+    "seen_count": 39
   },
   "სოფელ ბეთანიას": {
     "name": "სოფელ ბეთანიას",
     "district": "Mtatsminda",
-    "seen_count": 38
+    "seen_count": 39
   },
   "კვესეთს": {
     "name": "კვესეთს",
     "district": "Mtatsminda",
-    "seen_count": 38
+    "seen_count": 39
   },
   "ლუბლიანას ქ  n18 თან": {
     "name": "ლუბლიანას ქ. N18-თან",
@@ -6647,7 +6647,7 @@
   "ვარკეთილი 3": {
     "name": "ვარკეთილი 3",
     "district": "Samgori",
-    "seen_count": 74
+    "seen_count": 76
   },
   "მე 3 მიკროს 301": {
     "name": "მე-3 მიკროს 301",
@@ -9687,7 +9687,7 @@
   "სამადლოს": {
     "name": "სამადლოს",
     "district": "Mtatsminda",
-    "seen_count": 47
+    "seen_count": 48
   },
   "ვახტანგ 6": {
     "name": "ვახტანგ 6",
@@ -10667,7 +10667,7 @@
   "სოფ  ბერთუბანი": {
     "name": "სოფ. ბერთუბანი",
     "district": "Gldani",
-    "seen_count": 18
+    "seen_count": 20
   },
   "გიორგი წმინდა": {
     "name": "გიორგი წმინდა",
@@ -17817,7 +17817,7 @@
   "რუსთაველის 9": {
     "name": "რუსთაველის 9",
     "district": "Tsqneti",
-    "seen_count": 4
+    "seen_count": 5
   },
   "12 ჩიხები": {
     "name": "12 ჩიხები",
@@ -17837,7 +17837,7 @@
   "სუხიშვილები": {
     "name": "სუხიშვილები",
     "district": "Tsqneti",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ამილახვრის 4 ე 5 ე ჩიხები": {
     "name": "ამილახვრის 4-ე 5-ე ჩიხები",
@@ -30337,12 +30337,12 @@
   "ვარკეთილის მას  ზემო პლ": {
     "name": "ვარკეთილის მას. ზემო პლ.",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 16
   },
   "26 და 27 კორპუსებს": {
     "name": "26 და 27 კორპუსებს.",
     "district": "Samgori",
-    "seen_count": 2
+    "seen_count": 3
   },
   "ალ  მაჭავარიანის ქ  n9ბ თან": {
     "name": "ალ. მაჭავარიანის ქ. N9ბ თან",
@@ -31037,66 +31037,71 @@
   "მცხეთის ქ  1 შეს  n8ა ში": {
     "name": "მცხეთის ქ. 1 შეს. N8ა-ში",
     "district": "Vake",
-    "seen_count": 2
+    "seen_count": 3
   },
   "მცხეთის ქ  1 შეს  იგივე ბურკიაშვილი": {
     "name": "მცხეთის ქ. 1 შეს. იგივე ბურკიაშვილი",
     "district": "Vake",
-    "seen_count": 2
+    "seen_count": 3
   },
   "იროდიონ ევდოშვილის ქ  n 19 თან": {
     "name": "იროდიონ ევდოშვილის ქ. N 19-თან",
     "district": "Didube",
-    "seen_count": 2
+    "seen_count": 3
   },
   "წყნ  შოთა რუსთაველის ქ  n138გ თან": {
     "name": "(წყნ) შოთა რუსთაველის ქ. N138გ-თან",
     "district": "Tsqneti",
-    "seen_count": 1
+    "seen_count": 2
   },
   "11 ჩიხები": {
     "name": "11 ჩიხები",
     "district": "Tsqneti",
-    "seen_count": 1
+    "seen_count": 2
   },
   "რუსთაველის 1 შესახვევი": {
     "name": "რუსთაველის 1 შესახვევი",
     "district": "Tsqneti",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ცაცა ამირეჯიბის ქ  2 შეს  n51 თან": {
     "name": "ცაცა ამირეჯიბის ქ. 2 შეს. N51-თან",
     "district": "Samgori",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ფარსმან 2 ქველის ქ  და წყაროთუბნის კვეთაზე": {
     "name": "ფარსმან 2 ქველის ქ. და წყაროთუბნის კვეთაზე",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "წყაროთ უბნის": {
     "name": "წყაროთ უბნის",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მირიან ტაბიძე": {
     "name": "მირიან ტაბიძე",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ხევისპირის": {
     "name": "ხევისპირის",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ფარსმან მე 2 ქველის ქუჩებს": {
     "name": "ფარსმან მე-2 ქველის ქუჩებს",
     "district": "Gldani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ანდრია რაზმაძის ქ  n15 თან": {
     "name": "ანდრია რაზმაძის ქ. N15-თან",
     "district": "Vake",
+    "seen_count": 2
+  },
+  "ცხრა ძმის ქ  3 შეს  n3 თან": {
+    "name": "ცხრა ძმის ქ. 3 შეს. N3-თან",
+    "district": "Chugureti",
     "seen_count": 1
   }
 }
