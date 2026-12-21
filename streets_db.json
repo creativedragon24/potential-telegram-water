@@ -31143,5 +31143,25 @@
     "name": "თამარაშვილის N1 N2 N10",
     "district": "Vake",
     "seen_count": 1
+  },
+  "ცისკარიშვილის ქ  ბ კორპუსთან": {
+    "name": "ცისკარიშვილის ქ. ბ კორპუსთან",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ტიმოთე გაბაშვილი": {
+    "name": "ტიმოთე გაბაშვილი.",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "ცოლიკაურის ქ  n4 თან": {
+    "name": "ცოლიკაურის ქ. N4 თან",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "ნაგომარის ქ  n47 თან": {
+    "name": "ნაგომარის ქ. N47 თან",
+    "district": "Nadzaladevi",
+    "seen_count": 1
   }
 }
