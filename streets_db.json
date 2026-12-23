@@ -787,7 +787,7 @@
   "ჰოსპიტალის": {
     "name": "ჰოსპიტალის .",
     "district": "Isani",
-    "seen_count": 7
+    "seen_count": 8
   },
   "რატევანის n28 თან": {
     "name": "რატევანის N28 თან",
@@ -1757,12 +1757,12 @@
   "საფერავის": {
     "name": "საფერავის",
     "district": "Samgori",
-    "seen_count": 22
+    "seen_count": 23
   },
   "ჩხავერის": {
     "name": "ჩხავერის",
     "district": "Samgori",
-    "seen_count": 22
+    "seen_count": 23
   },
   "თავკვერის": {
     "name": "თავკვერის",
@@ -1777,12 +1777,12 @@
   "ბაბუციძის": {
     "name": "ბაბუციძის",
     "district": "Samgori",
-    "seen_count": 8
+    "seen_count": 9
   },
   "ნაკადულის": {
     "name": "ნაკადულის",
     "district": "Samgori",
-    "seen_count": 17
+    "seen_count": 18
   },
   "დოსითეოს ქუთათელის": {
     "name": "დოსითეოს ქუთათელის",
@@ -4412,7 +4412,7 @@
   "იოსებ და ლეონ ორბელების": {
     "name": "იოსებ და ლეონ ორბელების",
     "district": "Samgori",
-    "seen_count": 10
+    "seen_count": 11
   },
   "მიტროფანე ლაღიძის": {
     "name": "მიტროფანე ლაღიძის",
@@ -4902,7 +4902,7 @@
   "ბაქრაძის": {
     "name": "ბაქრაძის",
     "district": "Saburtalo",
-    "seen_count": 107
+    "seen_count": 108
   },
   "გაბუნიას": {
     "name": "გაბუნიას",
@@ -5227,7 +5227,7 @@
   "ტატიშვილის": {
     "name": "ტატიშვილის",
     "district": "Saburtalo",
-    "seen_count": 44
+    "seen_count": 45
   },
   "მილორავას": {
     "name": "მილორავას",
@@ -5697,7 +5697,7 @@
   "კალანდაძის": {
     "name": "კალანდაძის",
     "district": "Saburtalo",
-    "seen_count": 122
+    "seen_count": 123
   },
   "ქანთარიას": {
     "name": "ქანთარიას",
@@ -5887,7 +5887,7 @@
   "ანდრონიკაშვილის": {
     "name": "ანდრონიკაშვილის",
     "district": "Saburtalo",
-    "seen_count": 45
+    "seen_count": 46
   },
   "ათონელის": {
     "name": "ათონელის",
@@ -6462,12 +6462,12 @@
   "ყარყარაშვილის": {
     "name": "ყარყარაშვილის",
     "district": "Isani",
-    "seen_count": 66
+    "seen_count": 67
   },
   "უზნაძის": {
     "name": "უზნაძის",
     "district": "Isani",
-    "seen_count": 81
+    "seen_count": 82
   },
   "ხომერიკის მიქელაძე": {
     "name": "ხომერიკის(მიქელაძე)",
@@ -6477,12 +6477,12 @@
   "მესხეთის": {
     "name": "მესხეთის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "კაკაბეთის": {
     "name": "კაკაბეთის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "ტოლენჯის": {
     "name": "ტოლენჯის",
@@ -6492,17 +6492,17 @@
   "წალენჯიხის": {
     "name": "წალენჯიხის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "ყვარლის": {
     "name": "ყვარლის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "რატილის": {
     "name": "რატილის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "ამირეჯიბის": {
     "name": "ამირეჯიბის",
@@ -6512,7 +6512,7 @@
   "ანდღულაძის": {
     "name": "ანდღულაძის",
     "district": "Isani",
-    "seen_count": 70
+    "seen_count": 71
   },
   "13 იანვრის დურმიშიძის": {
     "name": "13 იანვრის(დურმიშიძის)",
@@ -9157,7 +9157,7 @@
   "დიღმის მასივი": {
     "name": "დიღმის მასივი",
     "district": "Didube",
-    "seen_count": 16
+    "seen_count": 18
   },
   "3 კვ  n7 n20  ყველა კორპუს": {
     "name": "3 კვ. N7-N20 (ყველა კორპუს)",
@@ -10892,7 +10892,7 @@
   "სოფ  თხინვალას": {
     "name": "სოფ. თხინვალას",
     "district": "Vake",
-    "seen_count": 11
+    "seen_count": 12
   },
   "დოდო აბაშიძის ქ": {
     "name": "დოდო აბაშიძის ქ.",
@@ -11542,7 +11542,7 @@
   "ოცხელის": {
     "name": "ოცხელის",
     "district": "Samgori",
-    "seen_count": 9
+    "seen_count": 10
   },
   "წმინდა ბარბარეს დასახლებას და ბაბუციძის ქუჩებს": {
     "name": "წმინდა ბარბარეს დასახლებას და ბაბუციძის ქუჩებს",
@@ -11652,7 +11652,7 @@
   "ალექსანდროულის": {
     "name": "ალექსანდროულის",
     "district": "Samgori",
-    "seen_count": 7
+    "seen_count": 8
   },
   "ზემო მეტალურგთა ქუჩებს": {
     "name": "ზემო მეტალურგთა ქუჩებს.",
@@ -11662,7 +11662,7 @@
   "არტურ ლაისტის": {
     "name": "არტურ ლაისტის",
     "district": "Samgori",
-    "seen_count": 14
+    "seen_count": 15
   },
   "ზურაბ იარაჯულის ქუჩას": {
     "name": "ზურაბ იარაჯულის ქუჩას",
@@ -11857,7 +11857,7 @@
   "17 იანვრის  დურმიშიძე  ქუჩებს": {
     "name": "17 იანვრის (დურმიშიძე) ქუჩებს.",
     "district": "Isani",
-    "seen_count": 20
+    "seen_count": 21
   },
   "n58 ომარ ხიზანიშვილის n16 n32  ლუწები": {
     "name": "N58 ომარ ხიზანიშვილის N16-N32 (ლუწები).",
@@ -13992,7 +13992,7 @@
   "ჟინვალის ქუჩას": {
     "name": "ჟინვალის ქუჩას",
     "district": "Nadzaladevi",
-    "seen_count": 11
+    "seen_count": 12
   },
   "მერაბ კოსტავას ქ n 75გ  ში": {
     "name": "მერაბ კოსტავას ქ.N 75გ -ში",
@@ -17087,22 +17087,22 @@
   "ზავრიევის": {
     "name": "ზავრიევის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ქობულაძის": {
     "name": "ქობულაძის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ალექსანდრე ჯანელიძის": {
     "name": "ალექსანდრე ჯანელიძის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "კოპცოვის": {
     "name": "კოპცოვის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ნავთლუღის დასახ  მე 2": {
     "name": "ნავთლუღის დასახ. მე-2",
@@ -17117,22 +17117,22 @@
   "ჯიქიას": {
     "name": "ჯიქიას",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ხარაბაძის": {
     "name": "ხარაბაძის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ბუკისციხის": {
     "name": "ბუკისციხის",
     "district": "Isani",
-    "seen_count": 5
+    "seen_count": 6
   },
   "ანთიმოზ ივერიელის": {
     "name": "ანთიმოზ ივერიელის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "იანქოშვილის  ნავთლუღის დასახლების მე 2 შეს   ქუჩებს": {
     "name": "იანქოშვილის (ნავთლუღის დასახლების მე-2 შეს.) ქუჩებს.",
@@ -22887,7 +22887,7 @@
   "მიკოლა ბაჟანის": {
     "name": "მიკოლა ბაჟანის",
     "district": "Isani",
-    "seen_count": 8
+    "seen_count": 9
   },
   "მარჯორი უორდროპის და აფშინაშვილის ქუჩებს  იუნკერთა ქუჩა": {
     "name": "მარჯორი უორდროპის და აფშინაშვილის ქუჩებს. იუნკერთა ქუჩა",
@@ -23267,12 +23267,12 @@
   "მანავის": {
     "name": "მანავის",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ლერწმის": {
     "name": "ლერწმის",
     "district": "Isani",
-    "seen_count": 4
+    "seen_count": 5
   },
   "ალექსანდრე ამილახვრის": {
     "name": "ალექსანდრე ამილახვრის",
@@ -23287,7 +23287,7 @@
   "საექიმოს": {
     "name": "საექიმოს",
     "district": "Isani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "მალხაზის შეს  ქაქუცა ჩოლოყაშვილის 1 კვ": {
     "name": "მალხაზის შეს. ქაქუცა ჩოლოყაშვილის 1 კვ.",
@@ -23317,7 +23317,7 @@
   "მარჯორი უორდროპის": {
     "name": "მარჯორი უორდროპის",
     "district": "Isani",
-    "seen_count": 2
+    "seen_count": 3
   },
   "გრ  აფშინაშვილის": {
     "name": "გრ. აფშინაშვილის",
@@ -26707,7 +26707,7 @@
   "რიჩარდ ჰოლბრუკის": {
     "name": "რიჩარდ ჰოლბრუკის",
     "district": "Isani",
-    "seen_count": 2
+    "seen_count": 3
   },
   "იან პრიბილის": {
     "name": "იან პრიბილის",
@@ -31287,181 +31287,201 @@
   "ოსიპ მანდელშტამის 1 ჩიხი": {
     "name": "ოსიპ მანდელშტამის 1 ჩიხი",
     "district": "Isani",
-    "seen_count": 2
+    "seen_count": 4
   },
   "პეტრე ხვედელიძის": {
     "name": "პეტრე ხვედელიძის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ორბელის ქუჩებს მოსკოვის გამზირი კვარტლებით  გარდა მოსკოვის გმზირის n2 8 ლუწი  n1 17 კენტი": {
     "name": "ორბელის ქუჩებს მოსკოვის გამზირი კვარტლებით (გარდა მოსკოვის გმზირის N2-8(ლუწი) N1-17(კენტი)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გაბრიელ სალოსის": {
     "name": "გაბრიელ სალოსის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დოდაშვილის": {
     "name": "დოდაშვილის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "წულაძის": {
     "name": "წულაძის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სამრეწველოს დასახლებას": {
     "name": "სამრეწველოს დასახლებას",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "თეთრი წყაროს": {
     "name": "თეთრი წყაროს",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "კობა ჩოხელის": {
     "name": "კობა ჩოხელის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ნარგიზის": {
     "name": "ნარგიზის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "აჰმედ ჯავადის": {
     "name": "აჰმედ ჯავადის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ჩკალოვის": {
     "name": "ჩკალოვის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "იუნკერთა ქუჩებს ბეგიაშვილის": {
     "name": "იუნკერთა ქუჩებს ბეგიაშვილის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ნავთლუღის დასახ  iii": {
     "name": "ნავთლუღის დასახ. III",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "vii ქუჩებს": {
     "name": "VII ქუჩებს",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "იანქოშვილის  ნავთლუღის დასახლების ii შეს   შოთა ნადირაშვილის": {
     "name": "იანქოშვილის (ნავთლუღის დასახლების II შეს.) შოთა ნადირაშვილის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "დირსის კორპუსებს": {
     "name": "(დირსის კორპუსებს)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ნავთლუღის n 10  არქის კომპლექსი": {
     "name": "ნავთლუღის N 10 (არქის კომპლექსი)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "აბულის ქუჩებს": {
     "name": "აბულის ქუჩებს",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მიქელაძის  ხომერკის": {
     "name": "მიქელაძის (ხომერკის)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ამირეჯიბის n 38 62  ლუწებს  n49 71  კენტებს": {
     "name": "ამირეჯიბის N 38-62 (ლუწებს) N49-71 (კენტებს)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "მთისძირის": {
     "name": "მთისძირის",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "უშაკოვის n 13 39  კენტებს": {
     "name": "უშაკოვის N 13-39 (კენტებს)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "n30 46  ლუწებს": {
     "name": "N30-46 (ლუწებს)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ყვარლის 6 შესახვევს და გეზათის ქუჩებს  სამგორის რაიონი": {
     "name": "ყვარლის 6 შესახვევს და გეზათის ქუჩებს. სამგორის რაიონი",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ლორთქიფანიძის  კაირო  n1 21  კენტი": {
     "name": "ლორთქიფანიძის (კაირო) N1-21 (კენტი)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "n2 14  ლუწი": {
     "name": "N2-14 (ლუწი)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ლორთქიფანიძის გასასვლელს": {
     "name": "ლორთქიფანიძის გასასვლელს",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "რევაზ მამისაშვილის n27 67  კენტები": {
     "name": "რევაზ მამისაშვილის N27-67 (კენტები)",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ქინძმარაულის ქუჩას შესახვევებით და ჩიხებით": {
     "name": "ქინძმარაულის ქუჩას შესახვევებით და ჩიხებით",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "გარდაბნის გზატკეცილს": {
     "name": "გარდაბნის გზატკეცილს",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "წმ  ბარბარეს დასახლებას": {
     "name": "წმ. ბარბარეს დასახლებას",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ზემო მეტალურგთა ქუჩებს  გორგასლის ქ  n50 52": {
     "name": "ზემო მეტალურგთა ქუჩებს. გორგასლის ქ. N50-52",
     "district": "Isani",
-    "seen_count": 1
+    "seen_count": 2
   },
   "ჩარგლის ქ  n 4 თან": {
     "name": "ჩარგლის ქ. N 4-თან",
     "district": "Nadzaladevi",
-    "seen_count": 1
+    "seen_count": 2
   },
   "სოფ  ახალდაბა": {
     "name": "სოფ. ახალდაბა",
     "district": "Tsqneti",
-    "seen_count": 2
+    "seen_count": 4
   },
   "ახალდაბის ქ  n 15 თან": {
     "name": "ახალდაბის ქ. N 15-თან",
     "district": "Tsqneti",
+    "seen_count": 2
+  },
+  "რევაზ მამისაშვილის ქ  n 11 თან": {
+    "name": "რევაზ მამისაშვილის ქ. N 11-თან",
+    "district": "Samgori",
+    "seen_count": 1
+  },
+  "იყალთოს ქ  n 27 თან": {
+    "name": "იყალთოს ქ. N 27-თან",
+    "district": "Saburtalo",
+    "seen_count": 1
+  },
+  "1 კვ  n 1ა სთან": {
+    "name": "1 კვ. N 1ა-სთან",
+    "district": "Didube",
+    "seen_count": 1
+  },
+  "1 კვ  n 1 თებს": {
+    "name": "1 კვ. N 1 თებს",
+    "district": "Didube",
     "seen_count": 1
   }
 }
