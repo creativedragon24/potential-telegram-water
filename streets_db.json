@@ -1557,52 +1557,52 @@
   "დმანისის": {
     "name": "დმანისის",
     "district": "Isani",
-    "seen_count": 61
+    "seen_count": 62
   },
   "მარტყოფის ქუჩა ჩიხებით შესახვევებით": {
     "name": "მარტყოფის ქუჩა ჩიხებით შესახვევებით",
     "district": "Isani",
-    "seen_count": 16
+    "seen_count": 17
   },
   "მთავარანგელოზის": {
     "name": "მთავარანგელოზის",
     "district": "Isani",
-    "seen_count": 57
+    "seen_count": 58
   },
   "მახათას ქუჩის შესახვევებით": {
     "name": "მახათას ქუჩის შესახვევებით",
     "district": "Isani",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ნასაკირალის": {
     "name": "ნასაკირალის",
     "district": "Isani",
-    "seen_count": 61
+    "seen_count": 62
   },
   "იერვატორის": {
     "name": "იერვატორის",
     "district": "Isani",
-    "seen_count": 16
+    "seen_count": 17
   },
   "სევანის": {
     "name": "სევანის",
     "district": "Isani",
-    "seen_count": 40
+    "seen_count": 41
   },
   "ალადაშვილის": {
     "name": "ალადაშვილის",
     "district": "Isani",
-    "seen_count": 61
+    "seen_count": 62
   },
   "ფაბრიციუსის ქუჩის შესახვევებით": {
     "name": "ფაბრიციუსის ქუჩის შესახვევებით",
     "district": "Isani",
-    "seen_count": 16
+    "seen_count": 17
   },
   "ერისთავის": {
     "name": "ერისთავის",
     "district": "Isani",
-    "seen_count": 113
+    "seen_count": 114
   },
   "ჩუბინიძეს და გურჯაანის ქ": {
     "name": "ჩუბინიძეს და გურჯაანის ქ",
@@ -1662,7 +1662,7 @@
   "თაყაიშვილი": {
     "name": "თაყაიშვილი",
     "district": "Mtatsminda",
-    "seen_count": 25
+    "seen_count": 26
   },
   "ზაჰესი": {
     "name": "ზაჰესი",
@@ -9507,7 +9507,7 @@
   "მირზა შაფის": {
     "name": "მირზა შაფის",
     "district": "Krtsanisi",
-    "seen_count": 6
+    "seen_count": 7
   },
   "ისპახანლის ქუჩა და მე 2 ჩიხი": {
     "name": "ისპახანლის ქუჩა და მე-2 ჩიხი",
@@ -12922,7 +12922,7 @@
   "ბაღაშვილი": {
     "name": "ბაღაშვილი",
     "district": "Gldani",
-    "seen_count": 11
+    "seen_count": 12
   },
   "ქართლი": {
     "name": "ქართლი",
@@ -23902,7 +23902,7 @@
   "ღამბაშიძე": {
     "name": "ღამბაშიძე",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ხორავა": {
     "name": "ხორავა",
@@ -23912,12 +23912,12 @@
   "ვასაძე": {
     "name": "ვასაძე",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "შავგულიძე": {
     "name": "შავგულიძე",
     "district": "Gldani",
-    "seen_count": 3
+    "seen_count": 4
   },
   "ამაღლების ქ  გას n 7 თან": {
     "name": "ამაღლების ქ. გას.N 7-თან",
@@ -32202,6 +32202,46 @@
   "გლადნულის 3 შეს  n5 თან": {
     "name": "გლადნულის 3 შეს. N5 თან",
     "district": "Gldani",
+    "seen_count": 1
+  },
+  "მთავარანგელოზის n15 თან": {
+    "name": "მთავარანგელოზის N15 თან",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ჩუბინიძეს და გურჯაანის": {
+    "name": "ჩუბინიძეს და გურჯაანის",
+    "district": "Isani",
+    "seen_count": 1
+  },
+  "ელენე ახვლედიანის ქ  აღმართი": {
+    "name": "ელენე ახვლედიანის ქ. აღმართი",
+    "district": "Chugureti",
+    "seen_count": 1
+  },
+  "ავჭალა 2 ხორავას და ვასაძის კვეთაზე": {
+    "name": "ავჭალა 2 ხორავას და ვასაძის კვეთაზე",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "აბაშიძის და გურიის ქუჩებს": {
+    "name": "აბაშიძის და გურიის ქუჩებს.",
+    "district": "Gldani",
+    "seen_count": 1
+  },
+  "იოსებ გრიშაშვილის ქ  n32 თან": {
+    "name": "იოსებ გრიშაშვილის ქ. N32 თან",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "იბრაჰიმ ისპაჰანლის": {
+    "name": "იბრაჰიმ ისპაჰანლის",
+    "district": "Krtsanisi",
+    "seen_count": 1
+  },
+  "ძმები სიმენსების": {
+    "name": "ძმები სიმენსების",
+    "district": "Krtsanisi",
     "seen_count": 1
   }
 }
